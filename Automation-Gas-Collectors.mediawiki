@@ -12,7 +12,6 @@ Gas collectors are simple contraptions that can be used to collect gas. They req
 <i>Note: If you intend to use it with a pipe system, put the extractor hopper <b>under</b> the multiblock hopper, or it won't work - gas collectors don't trigger extractors</i>
 
 ====Gas Collection Factors====
-<code>
 gas_helium:
     name: Helium
     factors:
@@ -40,7 +39,6 @@ gas_carbon_dioxide:
     name: Carbon Dioxide
     factors:
     - 'random:0.003;atmosphereheight:30:150;skylight:5:15'
-</code>
 
 ==== Multiblock ====
 Materials: 1x furnace, 1-4x end rod, 1x hopper
