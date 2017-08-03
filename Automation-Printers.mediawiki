@@ -1,0 +1,38 @@
+== Printers ==
+Printers do what alchemists couldn't - <b>convert cobblestone into other blocks!</b> You can use printers to generate carbyne (concrete/ship hull blocks), technical blocks (sponges), armor (terracotta/stained clay), and glass.
+
+To use the printer, ensure the sign has power. Then, put a focusing lens (prismarine crystals) in the top slot. Then, put cobblestone in the fuel slot. The printer should now begin converting.
+
+=== Printer Multiblock: ===
+
+[[https://i.gyazo.com/61271a33f65a7db40a82d338feea90bf.png]]
+[[https://i.gyazo.com/1d5c7357955af8a2730dbf7f73e6abce.png]]
+[[https://i.gyazo.com/7965311ca94adfd1253270eb88bdf9eb.png]]
+
+You replace the red blocks with the "machinery blocks", the blue block with "core blocks", and the white block with the "product block".
+
+==== Carbon Printer ====
+<b>See also: [http://www.starlegacy.net/wiki/m/44193093/page/Carbon_Processor Carbon Processors]</b>
+
+Generates: 2x Graxene Powder (Concrete Powder)
+Machinery Blocks: Sponge
+Core Block: Magma
+Product: Graxene Powder (Concrete Powder)
+
+==== Technical Printer ====
+Generates: 1x Technical Block (Sponge)
+Machinery Blocks: Redstone Lamps
+Core Block: Daylight Sensor
+Product: Technical Block (Sponge)
+
+==== Armor Printer ====
+Generates: 1x Armor (Stained clay/Terracotta)
+Machinery Blocks: Sponge
+Core Block: Anvil
+Product: Armor (Stained clay/Terracotta)
+
+==== Glass Printer ====
+Generates: 2x Glass
+Machinery Blocks: Sponge
+Core Block: End Rod
+Product: Glass
