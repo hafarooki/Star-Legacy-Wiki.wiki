@@ -6,9 +6,9 @@ Gravity Wells are a small area that has a massive gravitational force, the kind 
 
 Gravity Well Projectors can create mass shadows in hyperspace and pulse a powerful gravity-manipulating wave that freezes all cruising ships other than your own within 500 blocks. They're very useful for pirates, as you can interdict people along trade routes and freeze people while chasing them!
 
-[[File:gravwellfront.png|thumb|Front of the multiblock]]
+[[http://files.enjin.com/541320/modules/wiki/44193093/gravwellfront.png]]
 
-[[File:gravwellback.png|thumb|Back of the mulitblock]]
+[[http://files.enjin.com/541320/modules/wiki/44193093/gravwellback.png]]
 
 == How to Use == 
 
