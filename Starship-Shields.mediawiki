@@ -1,0 +1,72 @@
+== Particle Shield Subsystem ==
+Particle shields are essential subsystems for your starship. They vastly reduce the power of impacts on the starship's hull. They have a very high power capacity and take time to regenerate power.
+
+When they absorb impacts, their power goes down. The lower their power, the less they protect your ship.
+
+It is best to have your shields spread out and strategically placed. The closer to the impact, the more power it uses and the more it absorbs the impact. If the impact is outside of its range, it does not absorb the impact. Overlapping shields merely use up double the power, they do not spread the power usage.
+
+The equation for the absorbing strength is as follows: explosionPower / (strength / distance * powerPercent)
+
+The equation for power usage is as follows: (explosionPower * (200 / distance) * efficiency) / (blockCount / 1000)
+
+IMPORTANT: All shields have a "Maximum Saturation." What this means is that if the ship's block count is smaller than that number, then the shield cannot work on such a small ship.
+
+{| class="wikitable"
+|-
+! Class
+! Power Capacity
+! Strength
+! Range
+! Efficiency
+! Saturation
+|-
+! 0.8
+! 1,000,000
+! 100
+! 8 blocks
+! 300
+! 10
+|-
+! 3.0
+! 1,500,000
+! 150
+! 20 blocks
+! 250
+! 200
+|-
+! 6.5
+! 2,000,000
+! 175
+! 25 blocks
+! 200
+! 1000
+|-
+! 8.5
+! 3,000,000
+! 200
+! 35 blocks
+! 150
+! 2500
+|-
+|}
+
+Multiblocks:
+
+The sign for their multiblock can be [shield] or [particleshield]. '''The second line on the sign must be the shield's label.''' When you get hit, the damage reports will tell you which shield got hit, identified by the name you put.
+
+=== Multiblocks ===
+==== Class 0.8 (Tier 1) ====
+Materials needed: 1x glass, 1x glass pane, 1x iron block, 1x sponge
+https://i.gyazo.com/a98c52ec5b882c8e1047c79be2c36e1a.png
+==== Class 3.0 (Tier 2) ====
+Materials needed: 1x glass, 6x glass pane, 4x iron block, 5x stairs, 1x sponge
+https://i.gyazo.com/6ba154bec3cbafbd6d20c448b31fa40a.png
+https://i.gyazo.com/d7405f97c7a48627c0c9652e37b88b19.png
+==== Class 6.5 (Tier 3) ====
+Materials needed: 5x glass, 9x glass pane, 6x iron block, 8x stairs, 2x sponge
+https://i.gyazo.com/b4d7e120424490118f0ff01c23c64dbd.png
+https://i.gyazo.com/4196adcdb58ad6ef27280fe97d24b9cc.png
+==== Class 8.5 (Tier 4) ====
+Materials needed: 11x glass, 14x glass pane, 11x iron block, 18x stairs, 4x sponge
+https://i.gyazo.com/9cf0e84bb37bb3ec4de0b94efdbcc40a.png
+https://i.gyazo.com/fbc0c2e91d26ef651381b2d2984148ee.png
