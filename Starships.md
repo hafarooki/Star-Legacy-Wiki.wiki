@@ -1,1 +1,0 @@
-The core aspect of the server! Starships are very customizable and are fun to create.
