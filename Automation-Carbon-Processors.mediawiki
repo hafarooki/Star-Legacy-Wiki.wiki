@@ -1,0 +1,10 @@
+== Carbon Processor ==
+Carbon Processors convert graxene powder (concrete powder) to carbyne (concrete). The color of the resulting carbyne is determined by the color of the stained glass behind the furnace block.
+
+You use a carbon processor the same as a printer, except that you must use graxene powder rather than cobblestone.
+
+=== Multiblock ===
+Materials: 1x noteblock, 1x hopper, 4x iron block, 2x sponge, 2x glass, 4x glass pane,1x dropper, 1x gold block, 1x stained glass
+
+[[https://i.gyazo.com/4dc103ed1f23e61f227bb13a4722d181.png]]
+[[https://i.gyazo.com/03bd77c9abc7642be9ecc784d8067a78.png]]
