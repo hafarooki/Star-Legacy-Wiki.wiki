@@ -1,0 +1,17 @@
+== Wires ==
+Wires are similar to pipes, except they transfer power between machines. You'll need end rods to make wires (special recipe for end rods shown below) and technical blocks (sponges) for turning corners.
+
+<b>The power moves through the end rods, and if it ends up coming into contact with a noteblock of a valid machine, it transfers power to it</b>
+
+==== End Rod Recipe: ====
+[[https://i.gyazo.com/9e0e7d7c987a579263d510407d1155f0.png]]
+
+(Requires 3x copper ingot)
+
+=== Extractors ===
+Extractors (crafting tables) are built into most power-related machines (i.e. generators, power banks, etc.) and draw power from adjacent machine power computers (noteblocks). You simply attach a wire system to the extractor so that it pumps it out of the machine.
+
+Example:
+[[https://i.gyazo.com/a980db172f67952bbee0b315bf7d0fe7.jpg]]
+
+(Look at the black end rods and sponges, and what they are connecting to)
