@@ -78,8 +78,8 @@ Chargers take in fuel through their noteblock, and must receive it through wires
 ==== Multiblock ====
 Materials Required: 1x note block, 8x stained glass pane, 1x furnace, 2x tier block, 1x sign
 
-https://i.gyazo.com/87c86fb488860430c761d5802b1ecbfb.png
-https://i.gyazo.com/7a9d1cb0cfcca7db7c8bc5eb28e2acc3.png
+[[https://i.gyazo.com/87c86fb488860430c761d5802b1ecbfb.png]]
+[[https://i.gyazo.com/7a9d1cb0cfcca7db7c8bc5eb28e2acc3.png]]
 
 === PowerFurnace ===
 The power furnace is a cool machine that runs off of generator power rather than requiring material fuels like coal or wood. 
