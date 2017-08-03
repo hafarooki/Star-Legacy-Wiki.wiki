@@ -7,13 +7,13 @@ Here are the recipes for batteries
 
 Size A Battery - can hold up to 500 power.
 
-https://i.gyazo.com/386ae8f6e5beeab7af506d4e8e9ce1bc.png]]     
+[[https://i.gyazo.com/386ae8f6e5beeab7af506d4e8e9ce1bc.png]]     
 
 Size M Battery - can hold up to 1000 power.
 
-https://i.gyazo.com/e0cd202ccc23fd7f57392fd79dc89a56.png]]
+[[https://i.gyazo.com/e0cd202ccc23fd7f57392fd79dc89a56.png]]
 
-Size G Battery  - can hold up to 2000 power.
+[[Size G Battery  - can hold up to 2000 power.
 
 https://i.gyazo.com/20fe63e824a65933485a76071384ae58.png]]
 
