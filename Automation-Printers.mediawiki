@@ -9,7 +9,7 @@ To use the printer, ensure the sign has power. Then, put a focusing lens (prisma
 [[https://i.gyazo.com/1d5c7357955af8a2730dbf7f73e6abce.png]]
 [[https://i.gyazo.com/7965311ca94adfd1253270eb88bdf9eb.png]]
 
-You replace the red blocks with the "machinery blocks", the blue block with "core blocks", and the white block with the "product block".
+<b>You replace the red blocks with the "machinery blocks", the blue block with "core blocks", and the white block with the "product block".</b>
 
 ==== Carbon Printer ====
 <b>See also: [http://www.starlegacy.net/wiki/m/44193093/page/Carbon_Processor Carbon Processors]</b>
