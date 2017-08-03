@@ -42,4 +42,4 @@ line 1 [node]
 
 line 2 defense
 
-Then, you can do /settarget defense <player>
+Then, you can do /settarget defense [player]
