@@ -3,8 +3,8 @@ Wires are similar to pipes, except they transfer power between machines. You'll 
 
 <b>The power moves through the end rods, and if it ends up coming into contact with a noteblock of a valid machine, it transfers power to it</b>
 
-==== End Rod Recipe: ====
-[[https://i.gyazo.com/9e0e7d7c987a579263d510407d1155f0.png]]
+==== Wire Recipe: ====
+[[https://i.gyazo.com/a832f35d4daa6417c9e67eb3c5dd1596.png]]
 
 (Requires 3x copper ingot)
 
