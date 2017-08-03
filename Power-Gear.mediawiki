@@ -31,7 +31,7 @@ Boots:
 Blasters are the pinnacle of modern infantry weaponry. They come in four variants - blaster pistols, rifles, snipers, and cannons.
 
 === Blaster Pistol ===
-https://i.gyazo.com/1efd595aa7ecc5386b8da76412ce9030.png
+[[https://i.gyazo.com/1efd595aa7ecc5386b8da76412ce9030.png]]
 
 Blaster Pistols are cheap to make and cost little power, plus they have the most rapid rate of fire. However they do not do much damage.
 
@@ -44,7 +44,7 @@ Damage: 12
 Thickness: 1
 
 === Blaster Rifle ===
-https://i.gyazo.com/a9ff5eec708ce274680ee851c934cd1a.png
+[[https://i.gyazo.com/a9ff5eec708ce274680ee851c934cd1a.png]]
 
 Blaster Rifles are your well-rounded standard weapon. They do good damage and they have a fair rate of fire.
 
@@ -57,7 +57,7 @@ Damage: 15
 Thickness: 1
 
 === Blaster Sniper ===
-https://i.gyazo.com/97974570a73275d5af27c81afc37841b.png
+[[https://i.gyazo.com/97974570a73275d5af27c81afc37841b.png]]
 
 Blaster snipers are useful for shooting people at long distances or dealing lots of damage in tight, enclosed places with no cover. They do enough damage to one-shot someone who has no armor. Their drawback is that they have a very slow chargeup.
 
@@ -70,7 +70,7 @@ Damage: 20
 Thickness: 2
 
 === Blaster Cannon ===
-https://i.gyazo.com/5b096248aa669d4543f1d60262bea913.png
+[[https://i.gyazo.com/5b096248aa669d4543f1d60262bea913.png]]
 
 Blaster cannons are heavy, expensive weapons which create explosions on impact. They have a fairly slow chargeup but do very good damage. They cost a whopping 50 power per shot, so they are quite expensive to use.
 
