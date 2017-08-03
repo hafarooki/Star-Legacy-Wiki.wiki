@@ -1,4 +1,4 @@
-There are various classes of starships which have unique stats, such as block size, power output per second, and dropper percentages.
+There are various classes of starships which have unique stats, such as block size, power output per second, and cargo block percentages.
 
 NOTE: The minimum hull block (concrete) percentage, for all ships, is 30%
 
@@ -8,7 +8,7 @@ NOTE: The minimum hull block (concrete) percentage, for all ships, is 30%
 ! Minimum Blocks
 ! Maximum Blocks
 ! Power Output
-! Dropper Percent
+! Cargo Percent
 ! Role
 |-
 ! Speeder
