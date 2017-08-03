@@ -13,9 +13,9 @@ Size M Battery - can hold up to 1000 power.
 
 [[https://i.gyazo.com/e0cd202ccc23fd7f57392fd79dc89a56.png]]
 
-[[Size G Battery  - can hold up to 2000 power.
+Size G Battery  - can hold up to 2000 power.
 
-https://i.gyazo.com/20fe63e824a65933485a76071384ae58.png]]
+[[https://i.gyazo.com/20fe63e824a65933485a76071384ae58.png]]
 
 Charge them with a charger and then use them on a device.  A good example of this would be taking them with you when you are flying you drill and you run out of fuel and want to keep going.  To use them alt click on the sign that needs fuel with a battery.
 
