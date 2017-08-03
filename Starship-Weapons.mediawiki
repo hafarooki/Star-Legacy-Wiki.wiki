@@ -1,0 +1,45 @@
+== Starship Weapons ==
+There are many weapons available to shipwrights wanting to arm their builds. Weapons typically require power, which is provided from the starship's power output. They do large amounts of damage, although this can be absorbed using [http://www.cosmicconquest.net/wiki/m/44193093/page/Particle_Shields particle shields].
+
+=== Laser Cannons ===
+[[https://i.gyazo.com/7508864fb35cf36a74fa58ea97f576c7.png]]
+
+Materials required: 1x sponge, 1x piston
+
+Laser cannons are your most basic weapons. They use 100 power per shot, and have a range of 300 blocks. Their projectiles move straight forward and have an explosion power of 2.0. They can break armor, but not by much. NOTE: The color of the cannon shot is judged by the block behind the sponge. If it is colorable, it uses that as the color. So for example, if you put blue wool behind the sponge, your cannon shots would be blue.
+
+=== Pulse Cannons ===
+[[https://i.gyazo.com/57353619d282f17e43f6f11d365a1223.png]]
+
+Materials required: 1x sponge, 1x stained glass
+
+Pulse cannons are low powered weapons which, although the cannot breach armor, are useful for dealing small repeated damage to shields, using on larger ships, and killing players with. They are fully aimable, but have low range and a mere 1.0 explosion power. They use 50 power per shot, and have a range of 80 blocks. NOTE: The color of pulse cannons is based on the stained glass.
+
+=== Proton Torpedoes ===
+[[https://i.gyazo.com/1ab7937c14d9477845dd3d3fb280a7ec.png]]
+
+Materials required: 2x sponge, 1x dispenser
+
+Proton torpedoes are heavy weapons useful for smaller ships. They don't use any power per shot, but they require ammo in the form of firework rockets in their dispenser. They fire slow moving projectiles that have an explosion power of 5.0. They also have a two second cooldown. They have a range of 100 blocks.
+
+=== Heavy Lasers ===
+[[https://i.gyazo.com/5107adc39d05af0a1a2ee0c48767b12b.png]]
+
+Materials required: 7x redstone block, 28x stained glass (any color), 1x furnace
+
+Heavy lasers are powerful weapons useful for larger ships. They create three 3.0 power explosions on impact, with approximately 150 milliseconds in between. They use 3000 power per shot, and have a maximum range of 500 blocks. They are primarily useful on larger ships when fighting against other large ships.
+
+=== Auto Turrets ===
+[[https://i.gyazo.com/b8764272cdb7d391f7b1ac5cbd1a064d.png]]
+
+Materails required: 1x dispenser, 1x iron block, 1x redstone lamp.
+
+Auto turrets are mainly useful for ships that are too big to maneuver and shoot down smaller ships. They do not have a rapid enough rate of fire and consume too much power to have many of on small ships, so they are only truly useful on big ships. They are very effective on a cruiser firing against starfighters and corvettes. They have a range of 200 blocks, explosion power of 2.0, and power usage of 500. They are also primarily defensive weapons - if you move around or fire other weapons, they can't fire as much, and they have difficulty hitting moving targets. NOTE: If you put a dye in the dispenser, then it uses that as the color of the shot. The dispenser must also be facing the iron block.
+
+To set up auto turrets you need [node] signs. Place a sign on the dispenser that says, for example:
+
+line 1 [node]
+
+line 2 defense
+
+Then, you can do /settarget defense <player>
