@@ -1,0 +1,107 @@
+== Power Machines ==
+Here you will find all you need to know about power machines. The machines covered in this part of the wiki include generators, chargers, and power banks. Wires will be mentioned, but clearly explained [http://www.starlegacy.net/wiki/m/44193093/page/Wires here]. On this page, you will learn how to create and store power, and how you can use it. NOTE: This power is not to be confused with ship power, which is based on the ship's class and is pre-determined.
+
+=== Tiers ===
+Before you learn about the machines, you must know that all 3 machines have 3 tiers. The lowest tier has the least capacity for power while the highest tier has the most capacity for power. The tier 1 machines are built with iron blocks. The tier 2 machines are built with gold blocks. The tier 3 machines are built with diamond blocks. You cannot mix the tier blocks in a build. You must use 2 of the same tier block. REMEMBER, in order to use these machines you must unlock them through the /advance command. (For example, /advance generator2). 
+
+=== Furnaces ===
+Generators and Chargers require a furnace. In the top slot of the furnace, you MUST place a focusing lens (prismarine crystal). This allows the machine to operate. Without it, the machine will not work. (Note, the crystals cannot be shift clicked into the slot) In the bottom slot, you place either fuel or the charging item. 
+For example
+* Generators: Place fuel in the bottom slot and a prismarine crystal in the top slot. 
+* Chargers: Place the power armor or weapon you wish to charge in the bottom slot and the prismarine crystal in the top slot. 
+
+=== Generator ===
+Generators are the most essential tool for power generation. You build the machine to the tier you've advanced to (/advance command), input the fuel, and transfer the power to other machines. In order to transfer the power, you must use [http://www.starlegacy.net/wiki/m/44193093/page/Wires wires]. 
+To use a generator, you put the fuel in the fuel slot, and a focusing lens (prismarine crystals) in the smelting slot.
+
+'''Capacities'''
+* Tier 1 Generator: 100k power
+* Tier 2 Generator: 175k power
+* Tier 3 Generator: 250k power
+
+Generator Fuels (in order of least power generation to most power generation):
+
+hydrogen:
+  fuel: gas_hydrogen
+  cooldown: 400
+  power: 3000
+oxygen:
+  fuel: gas_oxygen
+  cooldown: 300
+  power: 1000
+nitrogen:
+  fuel: gas_nitrogen
+  cooldown: 200
+  power: 2500
+uranium:
+  fuel: uranium
+  cooldown: 1000
+  power: 7500
+coal:
+  fuel: COAL
+  cooldown: 40
+  power: 500
+charcoal:
+  fuel: COAL:1
+  cooldown: 40
+  power: 400
+coalblock:
+  fuel: COAL_BLOCK
+  cooldown: 300
+  power: 4000
+redstone:
+  fuel: REDSTONE
+  cooldown: 75
+  power: 750
+redstoneblock:
+  fuel: REDSTONE_BLOCK
+  cooldown: 350
+  power: 6500
+
+==== Multiblock ====
+Materials Required: 1x note block, 2x crafting table, 4x stained glass pane, 1x furnace, 2x redstone block, 2x tier block (iron, gold, or diamond), 1x sign. 
+
+[[https://i.gyazo.com/406588136d9443ddfadafb8c5e62334c.png]]
+[[https://i.gyazo.com/64f83176d1194ecb0ea9bd40272cfb10.png]]
+=== Charger ===
+Chargers are necessary for charging items such as batteries, blasters, power gear, and more!
+
+To use a charger, you put the focusing crystal in the smelting slot and the item to charge in the fuel slot. When it's done smelting it, it will go in the smelted-item slot.
+
+Chargers take in fuel through their noteblock, and must receive it through wires from a generator. 
+
+'''Capacities'''
+* Tier 1 Charger: 100k
+* Tier 2 Charger: 200k
+* Tier 3 Charger: 300k
+
+==== Multiblock ====
+Materials Required: 1x note block, 8x stained glass pane, 1x furnace, 2x tier block, 1x sign
+
+https://i.gyazo.com/87c86fb488860430c761d5802b1ecbfb.png
+https://i.gyazo.com/7a9d1cb0cfcca7db7c8bc5eb28e2acc3.png
+
+=== PowerFurnace ===
+The power furnace is a cool machine that runs off of generator power rather than requiring material fuels like coal or wood. 
+
+To use a power furnace, you put the focusing crystal in the fuel location and the item to be smelted into the smelting slot.  When it's done smelting it, it will go in the smelted-item slot.
+
+PowerFurnace takes in fuel through their noteblock, and must receive it through wires from a generator.
+
+==== Multiblock ====
+Materials Required: 1x note block, 8x stained glass pane, 1x furnace, 2x redstone block, 1x sign
+
+No images are being shown as this built just like a charger except replace the tier block with redstone blocks. This Multiblock will be re-worked as there is no way to automate getting items in and out of the device.  Hopefully pictures will be provided when the device is reworked.  
+
+Edit: Ian here. Power furnace pictures will be provided as soon as more testing is completed and information is gathered. Thanks and sorry. 
+
+=== Power Bank ===
+Power banks store very large amounts of power.
+
+You simply input the power into the noteblock and export it with the extractors (crafting tables).
+
+==== Multiblock ====
+Materials require: 11x stained glass, 8x stained glass pane, 3x redstone block, 2x crafting table, 2x tier block, 1x noteblock, 1x sign
+
+[[https://i.gyazo.com/c8a0242f766eb72a990fb455ddcb2948.png]]
+[[https://i.gyazo.com/f29dbfbb10ea2313f45aedbd29dcf088.png]]
