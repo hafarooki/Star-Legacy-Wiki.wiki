@@ -15,42 +15,56 @@ Tips for getting started:
 After you figure out the basics, you should join a settlement and pick a rank track. After you pick a rank track you can use /advance to create new technologies. You can also make your own settlement if you get enough money with /s create.
 
 === Useful Links ===
-[http://map.starlegacy.net The Map]
-==== Misc ====
-[http://www.starlegacy.net/wiki/m/44193093/page/Gas Gas] (Hydrogen is the most efficient power source!)
-
-[http://www.starlegacy.net/wiki/m/44193093/page/Batteries Batteries] (Flexible way to transfer power)
+[http://158.69.22.110:7070/ The Map]
 
 ==== Starships ====
-[https://docs.google.com/document/d/1q-mjmh3Gyrv_V4HyzrHxYLfecK602ZGo_rJssOt_YIA/edit?usp=sharing Combat For Dummies]
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-Combat-and-Combat-Ships]
 
-[http://www.starlegacy.net/wiki/m/44193093/page/Starship_Types Starship Types] (Every starship has a type, which limits the amount of droppers it can have and the power output, as well as block size)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Types] (Every starship has a type, which limits the amount of droppers it can have and the power output, as well as block size)
 
-[http://www.starlegacy.net/wiki/m/44193093/page/Particle_Shields Particle Shields] (Use these to protect your starships from assault by other starships!)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Shields] (Use these to protect your starships from assault by other starships!)
 
-[http://www.starlegacy.net/wiki/m/44193093/page/Hyperdrives Hyperdrives] (Essential tools for interstellar travel)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Hyperdrives] (Essential tools for interstellar travel)
 
-[http://www.starlegacy.net/wiki/m/44193093/page/Starship_Weaponry Starship Weapons] (An assortment of powerful weaponry that can be used to fight others!)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Weapons] (An assortment of powerful weaponry that can be used to fight others!)
 
-[http://www.starlegacy.net/wiki/m/44193093/page/Starship_Blueprints Starship Production] (Tools to help you build starships on large scales or rebuild destroyed ships!)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Production] (Tools to help you build starships on large scales or rebuild destroyed ships!)
 
-[http://www.starlegacy.net/wiki/m/44193093/page/Starship_Drills Starship Drills] (Mine large areas FAST!)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Drills] (Mine large areas FAST!)
 
-==== Machines ====
-[http://www.starlegacy.net/wiki/m/44193093/page/Power_Machines Power Machines] (Essentials for power management and charging items like blasters)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Gravity-Wells] (Used by pirates to capture players in hyperspace.)
 
-[http://www.starlegacy.net/wiki/m/44193093/page/Wires Wires] (Use these for power transfer!)
-
-[http://www.starlegacy.net/wiki/m/44193093/page/Pipes Pipes] (Use these for transporting & organizing items!)
-
-[http://www.starlegacy.net/wiki/m/44193093/page/Printers Printers] (Use these to generate useful materials from cobblestone)
-
-[http://www.starlegacy.net/wiki/m/44193093/page/Drills Drills] (Useful for clearing large areas and mining!)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Navcomputers] (Used to jump to hyperspace.)
 
 ==== Gear ====
-[http://www.starlegacy.net/wiki/m/44193093/page/Power_Gear Power Gear] (Much better than vanilla gear!)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Power-Gear] (Much better than vanilla gear!)
 
 ==== Defense ====
-[http://www.starlegacy.net/wiki/m/44193093/page/Base_Shield_Generator Base Shields] (Great for defending your base!)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Defense-Base-Shields] (Great for defending your base!)
 
-[http://www.starlegacy.net/wiki/m/44193093/page/Turrets Turrets] (Powerful weapons, good for large starships and base defense!)
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Defense-Turrets] (Powerful weapons, good for large starships and base defence!)
+
+==== Economy ====
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-Trading] (A full length guide to making money via trading.)
+
+==== Machines ====
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Automation-Power-Machines] (Essentials for power management and charging items like blasters)
+
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Automation-Wires] (Use these for power transfer!)
+
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Automation-Pipes] (Use these for transporting & organizing items!)
+
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Automation-Printers] (Use these to generate useful materials from cobblestone.)
+
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Automation-Carbon-Processors] (Use these to turn powder to carbine with electricity.)
+
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Automation-Gas-Collectors] (Use these to collect gas to power your generators or to sell.)
+
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Batteries] (Use these to carry power around with you.)
+
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/CraftBook] (Use these to do many more automation tasks with different pipes and unique redstone circuitry.)
+
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Elevators] (Use these to get up your buildings easily.)
+
+==== Info ====
+[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-Scale] (A guide to scale in the game.)
