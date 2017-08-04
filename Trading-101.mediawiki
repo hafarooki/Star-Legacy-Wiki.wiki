@@ -48,7 +48,7 @@ Two of which are uncommon.
 
 This map is built to be an easy to read chart of all the multipliers for systems, on the sides it puts a few little reminders and tips that have already been included here, those are just for sharing the map as it is without the wiki.
 
-=== A quick key to reading it ===
+=== Quick key ===
 
 Essentially as I mentioned just before there are only four multipliers. 
 
