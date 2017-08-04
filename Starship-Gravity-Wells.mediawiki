@@ -14,7 +14,7 @@ Gravity Well Projectors can create mass shadows in hyperspace and pulse a powerf
 
 Gravity well projectors are a Starship addition,  you build the multiblock on your ship. To toggle between on and off, right click the sign.
 
-Gravity wells will pull people out of hyperspace, but at the cost of 10,000 power per second, when enabled. While a Grav Well is on, you can "pulse" it to stop cruising ships in a 500 block radius. To pulse, just left click the sign while its toggled on.
+Gravity wells will pull people out of hyperspace, but at the cost of 10,000 power per second, when enabled. While a Grav Well is on, you can "pulse" it to stop cruising ships in a 500 block radius. To pulse, just left click the sign while its toggled on. This costs 2 chetherite shards.
 
 While your gravity well projector is enabled, nobody within 1000 blocks can jump to hyperspace.
 
