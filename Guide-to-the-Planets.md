@@ -1,4 +1,4 @@
-There are 16 planets on Star Legacy, each with different look and ores.
+There are 16 planets on Star Legacy, each with different looks and ores.
 
 **Safara Planets**
 
