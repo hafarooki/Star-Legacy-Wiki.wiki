@@ -1,26 +1,26 @@
-== Trading ==
+== Basics ==
 Trading can refer to a few things within SL, from doing spawn runs full of cacti to ecostations to selling ships and services to players. It holds it's definition of simply being the exchange of goods and so players use it in a variety of ways. 
 
 === Rundown ===
-The type of trading that is show here, which is the most common and official use of the term, involves buying items low at one station and selling it for a higher price at another station. It is one of the main ways colonists rank up and their ships types are optimized for it, with higher percentages of droppers, it is not just bound to them. Pirates and privateers alike can still use this method to get themselves cash.
+The type of trading that is show here, which is the most common and official use of the term, involves buying items low at one station and selling it for a higher price at another station. It is one of the main ways colonists rank up and their ships types are optimized for it with higher percentages of droppers. It is not just bound to them however, pirates and privateers alike can still use this method to get themselves cash.
 
 === Categories ===
-At spawn stations there are eight main trading NPCs you can buy items from: The Miner, Hunter, Redstoner, Shipwrite, Farmer, Excavator, Builder and Lumberjack.
+At spawn stations there are eight main trading NPCs you can buy items from: Miner, Hunter, Redstoner, Shipwrite, Farmer, Excavator, Builder and Lumberjack.
 
-There are a few NPCs you can sell to as well, they are all named Importers and are identical to each other.
+There are a few NPCs you can sell to as well in each station, they are all named Importers and are identical to each other.
+
+=== Example route and explanation ===
 
 Every item that can be bought or sold has a base price.
 Item's buy and sell prices are then modified by a multiplier which is assigned to NPCs in various systems.
-
-=== Example route and explanation ===
 
 For demonstrational purposes here are the multipliers between Safari and Titus:
 
 [[https://snag.gy/LhPHfK.jpg]]
 
 First things first it is vital to note:
-
 <b>At each station items of a category sell for half of the price that they are bought at.</b>
+
 So say I wanted to trade between these two systems I would need to find an item with a low multiplier at one system
 and a high multiplier at another. 
 
@@ -28,9 +28,9 @@ One choice would be Miner. It is sold with a 0.5 multiplier at Titus and sold fo
 
 All in all we now know we buy for a 0.5 multiplier and sell for a 0.55 multiplier.
 
-So we would buy what we wanted from Miner at Titus, generally it is smartest to chose the item with the highest price, then we would fly to Safara to sell it.
+So we would buy what we wanted from Miner at Titus then we would fly to Safara to sell it.
 
-Say diamonds cost 100c we would be buying them for 50c and selling them for 55c.
+Say diamonds from the miner had a base price of 100c we would be buying them for 50c and selling them for 55c.
 
 === Profit ===
 
@@ -44,11 +44,11 @@ Two of which are uncommon.
 <b> So generally the profit comes to around 10% <b/>
 
 
-== The Map ==
+== Map ==
 
 This map is built to be an easy to read chart of all the multipliers for systems, on the sides it puts a few little reminders and tips that have already been included here, those are just for sharing the map as it is without the wiki.
 
-=== Quick key ===
+=== Description ===
 
 Essentially as I mentioned just before there are only four multipliers. 
 
@@ -56,27 +56,33 @@ The shopping trolleys have the best buy prices (x0.5) and the ones with a red st
 
 The bank notes with green stars have the best selling prices (x1.11) and the other bank notes have the normal ones (x1.1).
 
-[[https://snag.gy/DP9ixV.jpg]]
+This key is repeated on the bottom of the map.
 
-== Safety ==
+[[https://snag.gy/ksm9OZ.jpg]]
+
+== Tips ==
+
+These tips should not be taken as rule, they are merely guidelines and ideas that you should consider whilst trading.
+
+=== Safety ===
 
 Trading can be one of the quickest ways to make money, however, the more money you use per run the more you make so it's not illogical to do runs with all of your cash. 
 
 This means you can lose everything or the vast majority of your money in a single trade run.
 
-=== Ships ===
+==== Ships ====
 
-❁ Have a fast ship - 20bps could be considered safe, you will normally always get a reasonable head start if you keep your eyes on the map however this may not be enough. If you are faster than the pirates you will have little to fear, although watch out for them using diagonal routes to cut you off. Going at an angle is quicker due to the nature of cruise so it can also be used to escape. 
+❁ Have a fast ship - 18bps and over could be considered safe, you will normally always get a reasonable head start if you keep your eyes on the map however this may not be enough. If you are faster than the pirates you will have little to fear, although watch out for them using diagonal routes to cut you off. Going at an angle is quicker due to the nature of cruise so on the other hand you can also use it to escape. 
 
-❁ Gear up your ship and learn to defend yourself, don't fall into the illusion that colonists are always prey. Both pirates and colonists are people and although pirates are geared slightly more to fight by nature, it is totally possible for a colonist to take out a pirate
+❁ Gear up your ship and learn to defend yourself, this is something that needs far more than one article to cover but don't fall into the illusion that colonists are always prey. Both pirates and colonists are people and although pirates are geared slightly more to fight by nature, it is totally possible for a colonist to take out a pirate.
 
-❁ Lock your ship! Some people on the server have little sense of decency and will take what they can, when they can. I have seen this happen to some people and potentially myself and it's enough to make you want to quit. When you exit hyperspace ships currently get destroyed due to a bug, this will turn off your lock. It is vital that you turn it back on. Additionally logging off in an ecostation means your ship is safe.
+❁ Lock your ship! Some people on the server have little sense of decency and will take what they can, when they can. I have seen this happen to some people and almost myself and it's enough to make you want to quit. When you exit hyperspace ships currently get destroyed due to a bug, this will turn off your lock. It is vital that you turn it back on. Additionally logging off in an ecostation means your ship is safe.
 
-=== Choices ===
+==== Choices ====
 
-❁ Use an ender chest and price dense routes where possible, a stack of diamond blocks can be worth around 80k yet it will only take up one space in your ender chest, this is great for a low risk run.
-
-❁ Go in groups, you can always split up to confuse and slow down pirates.
+❁ Use an ender chest and price dense routes where possible, for example a stack of diamond blocks can be worth around 80k yet it will only take up one space in your ender chest, this is great for a low risk run.
+ 
+❁ Fly in groups, you can always split up to confuse and slow down pirates.
 
 ❁ Get an escort, an escort can just be a friend or a member of your faction and they don't even have to be combat trained. They can distract the pirate by slowing down to bait them and then speed up to pull themselves out thus driving them off of you.
 
@@ -90,41 +96,47 @@ This means you can lose everything or the vast majority of your money in a singl
 
 Safara in my mind is in fact the safest system as it is the one that you spawn in, there are a few pirates that live there but there are no major threats that I know of. 
 
-Cerus is the quietest system however a player named Callum claims it as his own and if you are new he might be an irritation I suppose.
-
 Titus is home to Capra a small town consisting of four or more skilled pirates.
 
 Sirius is the second most populated system and is home to in my opinion the most powerful faction on the server. They are built on privateers however so you generally don't have to worry about pirates however they sometimes charge a tax to traders. Be wary of who is about and make sure you listen to what they say.
 
 Smoldus is a hub for violence and is the most populated system. Skydogs are the largest pirate faction on the server and have some of the best pirates alongside Capra. They're often ready to attack members of the large neighbouring colonist city of Geneva and so because of this they may also be ready to jump into space if you pass Aceor. Unlike Capra it seems to me they take every opportunity possible.
 
-== Tips. ==
+Cerus is the quietest system however a player named Callum claims it as his own and if you are new he might be an irritation I suppose. Skydogs are also setting up a base there.
+
+=== Efficiency ===
 
 These are just some ideas that will get you generating money faster and making sure you are in the know.
 
-=== Speed ===
-
-❁ Take another person but this time on your ship, once again, this can be a friend or a member of the faction. More people mean faster load times. They can also perform the ship first person second tactic whilst you get away.
-
-❁ Shift click whist buying things, this can be easy to miss and it drastically reduces the time you are at spawn by buying a stack rather than one item.
-
-❁ Both right and left click at the same time with shift, items can be bought with a left or a right click, if you click with both fingers you will be able to get a stack per click as such rather than half a stack.
+==== Ships ====
 
 ❁ Once again get a fast ship, not only is it useful for getting past pirates but it will obviously shorten the trip time.
 
 ❁ Get a better hyper drive, this will also reduce trip times.
 
+❁ Navigation computers can help a fair bit however they can be difficult and may slow down trip times if it takes you a few attempts to enter allowed coordinates.
+
+❁ With routes that don't have a high price per item the more droppers you have the more use you can make of your capital.
+
+==== Choices ====
+
+❁ Take another person but this time on your ship, once again, this can be a friend or a member of the faction. More people mean faster load times. They can also perform the ship first person second tactic whilst you get away. 
+
+❁ It also makes sense to pool your money together in a faction or group even if your friends aren't with you. More capital means more profit.
+
+❁ Shift click whist buying things, this can be easy to miss and it drastically reduces the time you are at spawn by buying a stack rather than one item.
+
+❁ Both right and left click at the same time with shift, items can be bought with a left or a right click, if you click with both fingers you will be able to get a stack per click as such rather than half a stack.
+
 ❁ Trade with NPCs that have items sold at a high price. This will reduce load times as you have to buy much less.
 
 ❁ Use storage blocks, diamond blocks take up a ridiculously small amount of space and wheat blocks can also be used although be warned as it may take a long time to convert all the wheat so you may be better settling for a smaller load and a faster trip if you are low on space. This is good for when you don't have much money though. 
 
-❁ Navigation computers can help a fair bit however they can be difficult and may slow down trip times if it takes you a few attempts to enter allowed coordinates.
-
-=== Personal recommendations ===
+==== Personal recommendations ====
 
 ❁ A first recommended route is - Titus with miner one way and farmer another. The farmer has one of the three extra high selling points so I make extra profit and the Miner means I have a small risk run as it takes up so little space and I can put it in my ender-chest. Safara is relatively safe although beware of Capra on Titus alpha as they can pop out of the planet which right between the hyperspace beacon and the ecostation.
 
-❁ A second recommended route is Cerus to Safara with Miner and back with Redstoner could really save on space. TNT costs 50c to buy and so is quite dense in it's cost per item. As mentioned many times before diamond blocks take up virtually no space which is what would be done on the return trip. For starting off this could be a virtually riskless route as you could store everything in a ender-chest. Although the miner does have a slightly worse buy price than most of the other points it doesn't make a difference as faster load times would balance things out.
+❁ A second recommended route is - Cerus to Safara with Miner and back with Redstoner could really save on space. TNT costs 50c to buy and so is quite dense in it's cost per item. As mentioned many times before diamond blocks take up virtually no space which is what would be done on the return trip. For starting off this could be a virtually riskless route as you could store everything in a ender-chest. Although the miner does have a slightly worse buy price than most of the other points it doesn't make a difference as faster load times would balance things out.
 
 ❁ Don't bind routes to your home system, you can always find a stepping stone route if the one you think is best is not by your home. I do this with the first route I mentioned by going to Titus from Smoldus with Lumber before proceeding onto Titus - Safara. I then go back with Redstone.
 
