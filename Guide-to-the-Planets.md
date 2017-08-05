@@ -72,7 +72,7 @@ Resources:Wood, Water, Lava, Iron, Gold, Quartz, Diamonds, Concrete Powder
 
 ![](http://i.imgur.com/FQZChmd.png)
 
-Resources: Wood, Emerald, Coal, Redstone, Concrete Powder
+Resources: Wood, Emerald, Coal, Redstone, Uranium, Concrete Powder
 
 **Demargos**: 
 
