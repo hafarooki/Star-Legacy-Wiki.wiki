@@ -24,7 +24,7 @@ Resources: Wood, Gold, Coal, Concrete Powder
 
 **Quod Canis**: 
 
-![](http://imgur.com/Oyu8kpT)
+![](http://imgur.com/Oyu8kpT.png)
 
 Resources: Wood, Water, Coal, Iron, Quartz, Titanium, Chetherite
 
