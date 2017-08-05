@@ -26,7 +26,7 @@ Resources: Wood, Gold, Coal, Concrete Powder
 
 ![](http://imgur.com/Oyu8kpT)
 
-Resources: Wood, Water, Coal, Iron, Quartz, Chetherite
+Resources: Wood, Water, Coal, Iron, Quartz, Titanium, Chetherite
 
 **Porrus**: 
 
