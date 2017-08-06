@@ -13,7 +13,7 @@ Laser cannons are your most basic weapons. They use 500 power per shot, and have
 
 Materials required: 1x sponge, 1x stained glass
 
-Pulse cannons are low powered weapons which, although the cannot breach armor, are useful for dealing small repeated damage to shields, using on larger ships, and killing players with. They are fully aimable, but have low range and a mere 1.0 explosion power. They use 300 power per shot, and have a range of 80 blocks. NOTE: The color of pulse cannons is based on the stained glass.
+Pulse cannons are low powered weapons which, although the cannot breach armor, are useful for dealing small repeated damage to shields, using on larger ships, and killing players with. They are fully aimable, but have low range and a mere 1.0 explosion power. They use 750 power per shot, and have a range of 80 blocks. NOTE: The color of pulse cannons is based on the stained glass.
 
 === Proton Torpedoes ===
 [[https://i.gyazo.com/1ab7937c14d9477845dd3d3fb280a7ec.png]]
