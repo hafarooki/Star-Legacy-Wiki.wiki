@@ -15,30 +15,27 @@ Gas collectors are simple contraptions that can be used to collect gas. They req
 gas_helium:
     name: Helium
     factors:
-    - 'random:0.001;atmosphereheight:0:50;skylight:0:5'
+    - 'random:0.01;atmosphereheight:0:50;skylight:0:5'
 
 gas_oxygen:
     name: Oxygen
     factors:
-    - 'random:0.003;skylight:12:15'
+    - 'random:0.02;skylight:12:15'
 
 gas_hydrogen:
     name: Hydrogen
     factors:
-    - 'random:0.001;atmosphereheight:100:255;skylight:12:15'
-     # TODO: Make hydrogen more common closer to stars
-    - 'spaceonly;random:0.01'
+    - 'random:0.015;atmosphereheight:100:255;skylight:12:15'
 
 gas_nitrogen:
     name: Nitrogen
     factors:
-    - 'random:0.005;atmosphereheight:150:255;skylight:12:15'
-    - 'spaceonly;random:0.01'
+    - 'random:0.025;atmosphereheight:150:255;skylight:12:15'
 
 gas_carbon_dioxide:
     name: Carbon Dioxide
     factors:
-    - 'random:0.003;atmosphereheight:30:150;skylight:5:15'
+    - 'random:0.02;atmosphereheight:30:150;skylight:5:15'
 
 ==== Multiblock ====
 Materials: 1x furnace, 1-4x end rod, 1x hopper
