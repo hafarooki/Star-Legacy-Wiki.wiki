@@ -23,20 +23,20 @@ Generator Fuels (in order of least power generation to most power generation):
 
 hydrogen:
   fuel: gas_hydrogen
-  cooldown: 400
-  power: 3000
+  cooldown: 200
+  power: 300
 oxygen:
   fuel: gas_oxygen
-  cooldown: 300
-  power: 1000
+  cooldown: 150
+  power: 100
 nitrogen:
   fuel: gas_nitrogen
-  cooldown: 200
-  power: 2500
+  cooldown: 100
+  power: 250
 uranium:
   fuel: uranium
-  cooldown: 1000
-  power: 7500
+  cooldown: 500
+  power: 5000
 coal:
   fuel: COAL
   cooldown: 40
