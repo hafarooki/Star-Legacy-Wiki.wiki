@@ -41,13 +41,13 @@ NOTE: The minimum hull block (concrete) percentage, for all ships, is 30%
 |-
 ! Heavy Freighter
 ! 4000
-! 6000
+! 8000
 ! 30,000
 ! 4.5%
 ! Freighter
 |-
 ! Barge
-! 6000
+! 8000
 ! 12000
 ! 35,000
 ! 4.5%
@@ -76,13 +76,13 @@ NOTE: The minimum hull block (concrete) percentage, for all ships, is 30%
 |-
 ! Destroyer
 ! 4000
-! 6000
-! 55,000
+! 8000
+! 60,000
 ! 2%
 ! Warship
 |-
 ! Cruiser
-! 6000
+! 8000
 ! 12000
 ! 75,000
 ! 2%
