@@ -81,19 +81,18 @@ Materials Required: 1x note block, 8x stained glass pane, 1x furnace, 2x tier bl
 [[https://i.gyazo.com/87c86fb488860430c761d5802b1ecbfb.png]]
 [[https://i.gyazo.com/7a9d1cb0cfcca7db7c8bc5eb28e2acc3.png]]
 
-=== PowerFurnace ===
+=== Power Furnace ===
 The power furnace is a cool machine that runs off of generator power rather than requiring material fuels like coal or wood. 
 
 To use a power furnace, you put the focusing crystal in the fuel location and the item to be smelted into the smelting slot.  When it's done smelting it, it will go in the smelted-item slot.
 
-PowerFurnace takes in fuel through their noteblock, and must receive it through wires from a generator.
+Power furnaces takes in fuel through their noteblock, and must receive it through wires from a generator.
 
 ==== Multiblock ====
-Materials Required: 1x note block, 8x stained glass pane, 1x furnace, 2x redstone block, 1x sign
+Materials Required: 1x note block, 4x stained glass pane, 1x furnace, 2x glass, 4x tier block, 1x sign
 
-No images are being shown as this built just like a charger except replace the tier block with redstone blocks. This Multiblock will be re-worked as there is no way to automate getting items in and out of the device.  Hopefully pictures will be provided when the device is reworked.  
-
-Edit: Ian here. Power furnace pictures will be provided as soon as more testing is completed and information is gathered. Thanks and sorry. 
+[[https://i.gyazo.com/1d78e858b4afcaab6aba9fa3e7b3932e.png]]
+[[https://i.gyazo.com/021b86e8bf83833a4ce850a896ac5368.png]]
 
 === Power Bank ===
 Power banks store very large amounts of power.
