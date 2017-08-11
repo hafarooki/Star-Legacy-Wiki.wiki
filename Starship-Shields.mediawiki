@@ -5,9 +5,11 @@ When they absorb impacts, their power goes down. The lower their power, the less
 
 It is best to have your shields spread out and strategically placed. The closer to the impact, the more power it uses and the more it absorbs the impact. If the impact is outside of its range, it does not absorb the impact. Overlapping shields merely use up double the power, they do not spread the power usage.
 
+Higher blast resistance blocks reduce the amount of damage shields take drastically, although they add mass to the ship, slowing it down. It is recommended that you armor the majority of your ship to make your shields efficient.
+
 The equation for the absorbing strength is as follows: explosionPower / (strength / distance * powerPercent)
 
-The equation for power usage is as follows: (explosionPower * (200 / distance) * efficiency) / (blockCount / 1000)
+The equation for power usage is as follows: (explosionPower * (200 / distance) * efficiency) / (blockCount / 2000)
 
 IMPORTANT: All shields have a "Maximum Saturation." What this means is that if the ship's block count is smaller than that number, then the shield cannot work on such a small ship.
 
