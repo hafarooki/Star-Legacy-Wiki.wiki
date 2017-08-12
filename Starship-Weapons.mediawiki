@@ -43,3 +43,11 @@ line 1 [node]
 line 2 defense
 
 Then, you can do /settarget defense [player]
+
+= Weapon Sets =
+As seen above in auto turrets, weapon sets are sets of weapons linked with [node] signs. Node signs need to be on the base block of the weapon - for example, for a cannon, the sponge, for a heavy laser, the rearmost redstone block.
+
+To control a weapon set, you need an iron block with a [weaponset] sign. On line two, just like node signs, you put the name of the weapon sets.
+
+=== Tips ===
+Weapon set names don't need to be capitalized. It's useful to have e.g. a separate set for pulse cannons. Weapon sets are also useful as you can have more weapons than your ship could normally fire at once on your ship in total, but divide them into sets of weapons small enough to actually fire. Mainly, it's useful for multicrew.
