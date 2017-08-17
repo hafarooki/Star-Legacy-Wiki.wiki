@@ -13,6 +13,6 @@ You cannot have any blocks behind thrusters or they don't work. Having walls of 
 ## Under the hood
 The actual equation for thruster acceleration is 0.5 + log(2 + totalAcceleration)
 
-The actual equation for thruster speed is 75 / (log(mass) / log(sqrt(totalSpeed) + 2))
+The actual equation for thruster speed is 70 / (log(mass) / log(sqrt(totalSpeed) + 2))
 
-The speed is limited by the starship's available thruster power divided by the power output times 1.5 (i.e. power / (totalSpeed * 1.5)
+The speed is limited by the starship's available thruster power divided by the power output times 2.5 (i.e. power / (totalSpeed * 2.5))
