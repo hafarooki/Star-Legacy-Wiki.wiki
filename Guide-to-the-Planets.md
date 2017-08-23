@@ -112,7 +112,7 @@ Trivia:
 * Before this wiki, there was a spreadsheet for the planets, you can still find it [here](https://docs.google.com/spreadsheets/d/1dhYK_GYlrfB28IIE4nTZvIDc3Q8qa0_f11Xg2Xj31Bk/edit#gid=0)
 * Many Bothans died to bring us this information.
 
-  Aecor:
+  **Aecor**:
     growth:
       cactus-modifier: 80
       cane-modifier: 80
@@ -124,7 +124,7 @@ Trivia:
       netherwart-modifier: 50
       vine-modifier: 80
       cocoa-modifier: 80
-  Arbusto:
+  **Arbusto**:
     growth:
       cactus-modifier: 100
       cane-modifier: 100
@@ -136,7 +136,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 100
       cocoa-modifier: 100
-  CerusAlpha:
+  **CerusAlpha**:
     growth:
       cactus-modifier: 30
       cane-modifier: 30
@@ -148,7 +148,7 @@ Trivia:
       netherwart-modifier: 100
       vine-modifier: 30
       cocoa-modifier: 30
-  CerusBeta:
+  **CerusBeta**:
     growth:
       cactus-modifier: 30
       cane-modifier: 30
@@ -160,7 +160,7 @@ Trivia:
       netherwart-modifier: 40
       vine-modifier: 30
       cocoa-modifier: 30
-  TitusAlphaIII:
+  **TitusAlphaIII**:
     growth:
       cactus-modifier: 30
       cane-modifier: 30
@@ -172,7 +172,7 @@ Trivia:
       netherwart-modifier: 100
       vine-modifier: 30
       cocoa-modifier: 30
-  TitusBeta:
+  **TitusBeta**:
     growth:
       cactus-modifier: 30
       cane-modifier: 30
@@ -184,7 +184,7 @@ Trivia:
       netherwart-modifier: 40
       vine-modifier: 30
       cocoa-modifier: 30
-  Collis:
+  **Collis**:
     growth:
       cactus-modifier: 90
       cane-modifier: 90
@@ -196,7 +196,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 90
       cocoa-modifier: 90
-  Demargos:
+  **Demargos**:
     growth:
       cactus-modifier: 75
       cane-modifier: 75
@@ -208,7 +208,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 75
       cocoa-modifier: 75
-  Terram:
+  **Terram**:
     growth:
       cactus-modifier: 75
       cane-modifier: 75
@@ -220,7 +220,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 75
       cocoa-modifier: 75
-  Harenum:
+ ** Harenum**:
     growth:
       cactus-modifier: 20
       cane-modifier: 20
@@ -232,7 +232,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 20
       cocoa-modifier: 20
-  Koryza:
+  **Koryza**:
     growth:
       cactus-modifier: 90
       cane-modifier: 90
@@ -244,7 +244,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 90
       cocoa-modifier: 90
-  Orcus:
+  **Orcus**:
     growth:
       cactus-modifier: 50
       cane-modifier: 50
@@ -256,7 +256,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 50
       cocoa-modifier: 50
-  Syre:
+  **Syre**:
     growth:
       cactus-modifier: 50
       cane-modifier: 50
@@ -268,7 +268,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 50
       cocoa-modifier: 50
-  Porrus:
+  **Porrus**:
     growth:
       cactus-modifier: 65
       cane-modifier: 65
@@ -280,7 +280,7 @@ Trivia:
       netherwart-modifier: 30
       vine-modifier: 65
       cocoa-modifier: 65
-  QuodCanis:
+  **QuodCanis**:
     growth:
       cactus-modifier: 95
       cane-modifier: 95
