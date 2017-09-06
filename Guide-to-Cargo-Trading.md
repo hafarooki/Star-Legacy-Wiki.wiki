@@ -71,4 +71,4 @@ Minerals:
   - DIAMOND
   color: GRAY
   exportPrice: 50
-  importPrice: 54
+  importPrice: 53
