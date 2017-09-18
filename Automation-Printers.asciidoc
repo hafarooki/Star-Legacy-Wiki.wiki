@@ -5,10 +5,10 @@ To use the printer, ensure the sign has power. Then, put a focusing lens (prisma
 
 === Printer Multiblock: ===
 
-[[http://prntscr.com/gmflv7]]
-[[http://prntscr.com/gmflnj]]
-[[http://prntscr.com/gmflyq]]
-[[http://prntscr.com/gmfm2d]]
+image::https://image.prntscr.com/image/mHHei3CqQayH_ZiZ6mDxTw.png[]
+image::https://image.prntscr.com/image/bIqQc6OfShivgbkxsiExfA.png[]
+image::https://image.prntscr.com/image/PboLkJC-SgWdYxtRmb9jsA.png[]
+image::https://image.prntscr.com/image/hf1Xm9AOQyK8I4ci7EdULQ.png[]
 
 <b>You replace the red blocks with the "machinery blocks", the blue block with "core blocks", and the white block with the "product block".</b>
 
