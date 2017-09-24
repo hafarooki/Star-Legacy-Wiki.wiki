@@ -1,6 +1,8 @@
 There are various classes of starships which have unique stats, such as block size, power output per second, and cargo block percentages.
 
 NOTE: The minimum hull block (concrete) percentage, for all ships, is 30%
+
+
 - Place a sign with "[cruiser]" on Line 1 to establish a Cruiser Control.
 - Place a sign with "[helm]" on Line 1 to establish Rotation Control.
 
