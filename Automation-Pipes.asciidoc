@@ -2,7 +2,7 @@
 Pipes are useful tools that allow you to efficiently and neatly transport and organize items. You can use pipes for managing factories and furnace systems and for unloading/loading material onto ships.
 
 === Exporting ===
-To export items using pipes, you need a hopper and an exporting inventory, and a glass pipe system. You can point the hopper into a glass pipe, and items attempting to enter the hopper via the inventory block above it will instead stay in the inventory block and attempt to go through the pipe system.
+To export items using pipes, you need a container with an extractor *(Crafting Table)*. The items inside the container will be extracted and moved through the pipes.
 
 Example:
 [[https://i.gyazo.com/96f7801bdb90020deda80864773a0431.png]]
@@ -17,3 +17,5 @@ Example:
 
 === Stained Glass Pipes ===
 If you use stained glass pipes, then the pipes don't mix with stained glass pipes of other colors even if they are touching.
+
+_Note: Pipes are also replacable with Glass-panes to save cost._
