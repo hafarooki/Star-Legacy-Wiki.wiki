@@ -13,4 +13,4 @@ If you use stained glass pipes, then the pipes don't mix with stained glass pipe
 _Note: Pipes are also replacable with Glass-panes to save cost._
 
 Example:
-image::https://cdn.discordapp.com/attachments/323352015688302592/362700698711883776/2017-09-28_05.42.51.png[Pipes]Items are extracted from the chest and through the light-blue colored glass to the furnace.
+![](https://cdn.discordapp.com/attachments/323352015688302592/362700698711883776/2017-09-28_05.42.51.png)
