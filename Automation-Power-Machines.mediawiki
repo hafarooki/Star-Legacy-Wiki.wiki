@@ -99,6 +99,11 @@ Power banks store very large amounts of power.
 
 You simply input the power into the noteblock and export it with the extractors (crafting tables).
 
+'''Capacities'''
+* Tier 1 : 300.000 Energy
+* Tier 2 : 400.000 Energy
+* Tier 3 : 500.000 Energy
+
 ==== Multiblock ====
 Materials require: 11x stained glass, 8x stained glass pane, 3x redstone block, 2x crafting table, 2x tier block, 1x noteblock, 1x sign
 
