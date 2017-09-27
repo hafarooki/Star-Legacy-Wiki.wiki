@@ -3,6 +3,8 @@ Printers do what alchemists couldn't - convert cobblestone into other blocks! Yo
 
 To use the printer, ensure the sign has power. Then, put a focusing lens (prismarine crystals) in the top slot. Then, put cobblestone in the fuel slot. The printer should now begin converting.
 
+_Note : Printers can only generate white-colored carbyne. You need a *Carbon Processor* to create Black Carbyne._
+
 === Printer Multiblock: ===
 
 image::https://image.prntscr.com/image/mHHei3CqQayH_ZiZ6mDxTw.png[]
