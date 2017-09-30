@@ -23,6 +23,9 @@ Example :
 [[https://cdn.discordapp.com/attachments/323352015688302592/363798347674550282/2017-10-01_06.23.40.png]]
 
 Yellow Block - Input
+
 Green Block - Output Works
-Red Block - Output Doesn't Work.
+
+Red Block - Output Doesn't Work
+
 
