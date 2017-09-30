@@ -15,3 +15,14 @@ Example:
 [[https://i.gyazo.com/a980db172f67952bbee0b315bf7d0fe7.jpg]]
 
 (Look at the black end rods and sponges, and what they are connecting to)
+
+== Separators ===
+In order to create multiple complicated wiring without mixing inputs up and being able to rotate freely. The separators were invented. 
+
+Example :
+[[https://cdn.discordapp.com/attachments/323352015688302592/363798347674550282/2017-10-01_06.23.40.png]]
+
+Yellow Block - Input
+Green Block - Output Works
+Red Block - Output Doesn't Work.
+
