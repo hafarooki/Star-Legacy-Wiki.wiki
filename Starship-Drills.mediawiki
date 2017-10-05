@@ -19,6 +19,6 @@ Tier Blocks:
 * Tier 3: Emerald Block
 (It is important to note that the diamond block is tier 2 and the emerald block is tier 3. This is unlike the power machines, where gold is tier 2 and diamond is tier 3. Don't mix it up!)
 
-[[https://i.gyazo.com/41743d3dd8dc45b8708db19ce7f1863a.png]]
+[[https://gyazo.com/516fc4167db749a40a8d887a3c673f13.png]]
 
 The sign must read [drill], and when clicked will automatically assign the correct tier.
