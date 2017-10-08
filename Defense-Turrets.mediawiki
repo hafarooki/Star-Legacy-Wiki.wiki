@@ -10,7 +10,7 @@ Example:
 Good for small or medium ships, and for precise anti-player shots, these turrets fire one single heavy energy projectile that move exactly where the player is looking.
 
 ==== Multiblock ====
-Materials required: 1x sponge, 1x concrete, 3x terracotta, 7x stairs, 1x iron block, 2x glass, 2x stained glass
+Materials required: 1x sponge, 1x concrete, 3x stained terracotta, 7x stairs, 1x iron block, 2x glass, 2x stained glass
 
 [[https://i.gyazo.com/3fe821bc1cd3c61324cfc81576e26148.png]]
 [[https://i.gyazo.com/0b8fcca833e10d2c0d73cdf770e6dc14.png]]
@@ -20,7 +20,7 @@ Materials required: 1x sponge, 1x concrete, 3x terracotta, 7x stairs, 1x iron bl
 Good for medium to large ships and for anti-ship heavy defense, these turrets are larger and slightly more expensive, but pack twice the firepower. However, they are less accurate.
 
 ==== Multiblock ====
-Materials required: 4x sponge, 8x concrete, 13x stairs, 3x terracotta, 1x iron block, 2x glass, 4x stained glass
+Materials required: 4x sponge, 8x concrete, 13x stairs, 3x stained terracotta, 1x iron block, 2x glass, 4x stained glass
 
 [[https://i.gyazo.com/e43952d760fe1fbed6457b8f2c366c59.png]]
 [[https://i.gyazo.com/2922733d7b5e381f0be10946dc0e58c3.png]]
