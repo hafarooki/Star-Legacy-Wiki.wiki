@@ -2,11 +2,18 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 
 = Getting Started =
 
-The interstellar government has provided you a starting balance from their refugee funds. Use it to acquire a ship from the shop and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using &quot;/kit space&quot;. You can use the [http://158.69.22.110:7070/?worldname=Andromeda&mapname=flat&zoom=3&x=36864&y=64&z=15176 Map] to navigate the systems (Link in-game is &quot;/map&quot;). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-the-Planets Planet] to go to where you can start setting up a base. ### Re-textured blocks In this server you may encounter several different terms used for blocks. Here's an example of blocks which have been re-textured or renamed. [[File:https://i.imgur.com/sZ5TO7y.png|Re-textured blocks]] ## Flying a ship After acquiring a ship, you need to first &quot;re-detect&quot; the ship. To do this you need to left-click with your clock on the starship computer. On the UI you will see several options. Here you can also choose to add pilots who can access your ship and change the ship type
+The interstellar government has provided you a starting balance from their refugee funds. Use it to acquire a ship from the shop and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using &quot;/kit space&quot;. You can use the [http://158.69.22.110:7070/?worldname=Andromeda&mapname=flat&zoom=3&x=36864&y=64&z=15176 Map] to navigate the systems (Link in-game is &quot;/map&quot;). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-the-Planets Planet] to go to where you can start setting up a base. 
+
+=== Re-textured blocks ===
+In this server you may encounter several different terms used for blocks. Here's an example of blocks which have been re-textured or renamed. [[File:https://i.imgur.com/sZ5TO7y.png|Re-textured blocks]] 
+
+== Flying a ship ==
+After acquiring a ship, you need to first &quot;re-detect&quot; the ship. To do this you need to left-click with your clock on the starship computer. On the UI you will see several options. Here you can also choose to add pilots who can access your ship and change the ship type
 
 To pilot your ship, you need to right-click the starship computer with a clock in your hand. Think of the clock as the keys and steering wheel to your ship. In case you need one, use &quot;/kit clock&quot;. To bring a passenger with you, they need to be on board the ship before you activate the ship.
 
-After piloting the ship, you can move your ship around. There are 3 ways to move your ship: ### 1. &quot;Shift&quot; Flying
+After piloting the ship, you can move your ship around. There are 3 ways to move your ship:
+=== 1. &quot;Shift&quot; Flying ===
 
 With Shift flying, you can move quickly over short distances, and quickly change directions. Hold the clock in your hand and look in the direction you want to move in and hold the sneak key (by default, shift, hence the name).
 
