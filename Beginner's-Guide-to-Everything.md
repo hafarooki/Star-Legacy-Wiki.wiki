@@ -7,7 +7,9 @@ The interstellar government has offered you a starting balance from their refuge
 In this server you may encounter several different terms used for blocks. Here's an example of blocks which have been re-textured or renamed.
 ![Re-textured blocks](https://i.imgur.com/sZ5TO7y.png)
 ## Flying a ship
-After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. To pilot your ship, you need to right-click the starship computer with a clock in your hand. Think of the clock as the keys and steering wheel to your ship. In case you need one, use "/kit clock". To bring a passenger with you, they need to be on board the ship before you activate the ship.
+After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. On the UI you will see several options. Here you can also choose to add pilots who can access your ship and change the ship type
+
+To pilot your ship, you need to right-click the starship computer with a clock in your hand. Think of the clock as the keys and steering wheel to your ship. In case you need one, use "/kit clock". To bring a passenger with you, they need to be on board the ship before you activate the ship.
 
 After piloting the ship, you can move your ship around. There are 3 ways to move your ship:
 ### 1. "Shift" Flying
@@ -46,4 +48,6 @@ Now with a base set up you should protect it using GriefPrevention, or GP for sh
 In other systems like Frigus and Ignum, you may find interesting planets with items that cannot be found in Sobrii. To get there, you will need a [[hyperdrive|Starship-Hyperdrives]]. A hyperdrive runs on Cheterite for fuel, which can be mined on asteroids. With your hyperdrive fueled and ready, head to one of the hyperspace beacons of the corresponding system you're heading to. With help of the hyperdrive, you can also establish trade routes between systems which import and export crates from or to other systems. For more info, check out [[Guide to Cargo Trading|Guide-to-Cargo-Trading]]. Once you've unlocked a [[navigational computer|Starship-Navcomputers]], you can use it to go through hyperspace to any point in space. However, you may get caught in mass shadows like dark matter, planets, or stars. The best way remains to be using hyperspace beacons.
 
 ## Settlements and Nations
-Settlements are based on Townie plugins 
+You can claim unclaimed regions as settlements. To create one, use /s create [settlementname]. Each settlement costs depending on the area of the region. To keep the area, your settlement must pay an hourly upkeep depending on the size of your settlement. 
+
+To claim more regions, you need to establish a nation and claim another settlement. Use /n create [nationname] and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
