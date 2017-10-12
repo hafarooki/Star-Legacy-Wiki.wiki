@@ -52,6 +52,10 @@ You can claim unclaimed regions as settlements. To create one, use /s create [se
 
 To claim more regions, you need to establish a nation and claim another settlement. Use /n create [nationname] and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
 
-# Starships, Advancements, and More
+# Starships, Advancements, and more
 
 To learn more, click on each page on the right side of this wiki
+
+# Help build this Wiki!
+
+If you know something that isn't on this Wiki, feel free to edit or add a page for yourself by [signing up on GitHub](https://github.com/join).
