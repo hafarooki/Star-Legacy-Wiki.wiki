@@ -2,12 +2,32 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 
 # Getting Started
 
-The interstellar government has offered you a starting balance from their refugee funds. Use it to acquire a ship from the shop and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using "/kit space". You can use the [Map](http://158.69.22.110:7070/?worldname=Andromeda&mapname=flat&zoom=3&x=36864&y=64&z=15176) to navigate the systems (Link in-game is "/map"). Pick a [Planet](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-the-Planets) to go to where you can start setting up a base. 
+The interstellar government has offered you a starting balance from their refugee funds. Use it to acquire a ship from the shop and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using "/kit space". You can use the [Map](http://158.69.22.110:7070/?worldname=Andromeda&mapname=flat&zoom=3&x=36864&y=64&z=15176) to navigate the systems (Link in-game is "/map"). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [Planet](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-the-Planets) to go to where you can start setting up a base. 
 ### Re-textured blocks
 In this server you may encounter several different terms used for blocks. Here's an example of blocks which have been re-textured or renamed.
 ![Re-textured blocks](https://i.imgur.com/sZ5TO7y.png)
 ## Flying a ship
-After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. To pilot your ship, you need to right-click with your clock on the starship computer. In case you need one, use "/kit clock". To bring a passenger with you, they need to be on board the ship before you activate the ship. 
+After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. To pilot your ship, you need to right-click the starship computer with a clock in your hand. Think of the clock as the keys and steering wheel to your ship. In case you need one, use "/kit clock". To bring a passenger with you, they need to be on board the ship before you activate the ship.
+
+After piloting the ship, you can move your ship around. There are 3 ways to move your ship:
+1. "Shift" Flying
+With Shift flying, you can move quickly over short distances, and quickly change directions. Hold the clock in your hand and look in the direction you want to move in and hold the sneak key (by default, shift, hence the name).
+2. Cruising
+Cruising is the best way to move over longer distances, like getting across a planet or going from the eco station to a planet, or travelling between planets. Your ship needs time to accelerate to a target speed while cruising and the speed you cruise at is determined by your [[thrusters|Starship-Thrusters]]
+
+To cruise, simply right click the cruise sign while facing the direction you want to go in.
+(To make a cruise sign, place a sign that says [cruise] on line 1 and right click it)
+3. Steering
+Using the helm of your starship, you can rotate it right or left 90 degrees.
+To use it, right click the sign to turn right, or left click to turn left.
+(To make a helm sign, place a sign that says [helm] on line 1 and right click it)
+
+Tips
+ - If there is a block in the way of your ship, you cannot move it in that direction.
+ - Stained glass blocks act as hangars - you can fly through them!
+ - Remember to click on your name on the map again after going through a world transfer! (i.e. entering a planet)
+ - To release your starship, type /release or right click the starship computer
+ - Use F3 to see the direction you are facing
 
 ## Rank paths
 Meanwhile, you should decide on a rank path (/ranktrack). To do this you need to first apply on the [forum](http://www.minecraftforum.net/forums/servers/pc-servers/2854672-star-legacy-space-starships-machines-planets). There are three rank paths available: Colonist, Pirate, and Privateers
