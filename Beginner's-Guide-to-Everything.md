@@ -18,3 +18,6 @@ Now that you're on a planet, you should build a cryopod. A cryopod is where you'
 
 ## Claiming Land
 Now with a base set up you should protect it using GriefPrevention, or GP for short. You'll need a golden shovel to do this (gold can be acquired on asteroids). For more info, you should check out the tutorial in this [video on YouTube](https://www.youtube.com/watch?v=VDsjXB-BaE0).
+
+## Getting to Neighboring Systems
+In other systems like Frigus and Ignum, you may find interesting planets with items that cannot be found in Sobrii. To get there, you will need a [[hyperdrive|Starship-Hyperdrives]]. A hyperdrive runs on Cheterite for fuel, which can be mined on asteroids. With your hyperdrive fueled and ready, head to one of the hyperspace beacons of the corresponding system you're heading to. With help of the hyperdrive, you can also establish trade routes between systems which import and export crates from or to other systems. For more info, check out [[Guide to Cargo Trading|Guide-to-Cargo-Trading]]. Once you've unlocked a [[navigational computer|Starship-Navcomputers]], you can use it to go through hyperspace to any point in space. However, you may get caught in mass shadows like dark matter, planets, or stars. The best way remains to be using hyperspace beacons.
