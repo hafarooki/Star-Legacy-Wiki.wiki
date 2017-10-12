@@ -38,7 +38,7 @@ Meanwhile, you should decide on a rank path (/ranktrack). To do this you need to
 After choosing a rank path, you may now earn points. Points can be used to rank up, unlocking access to bigger ships, or traded for advancements in technology such as [hyperdrives](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Hyperdrives), [navigational computers](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Navcomputers), etc. More advancements will be made available to unlock as you rank up.
 
 ## Cryopod
-Now that you're on a planet, you should build a cryopod. A cryopod is where you'd respawn if you die. If a cryopod gets destroyed, obstructed, or moved, you will respawn at the eco station instead. You can acquire the basic materials you need from "/kit cryo". After building your cryopod, put a sign with "[cryopod]" on the first line and right-click on the sign to activate it. Below is the simplest design for a cryopod. You should cover your cryopod with more blocks or even hide it to prevent it being destroyed. For more info use "/info cryopod"
+Now that you're on a planet, you should build a cryopod. A cryopod is where you'd respawn if you die. If a cryopod gets destroyed, obstructed, or moved, you will respawn at the eco station instead. You also can not have more than one cryopod. You can acquire the basic materials you need from "/kit cryo". After building your cryopod, put a sign with "[cryopod]" on the first line and right-click on the sign to activate it. Below is the simplest design for a cryopod. You should cover your cryopod with more blocks or even hide it to prevent it being destroyed. For more info use "/info cryopod"
 ![Diagram of a cryopod](https://i.imgur.com/oaleKwu.png)
 
 ## Claiming Land
