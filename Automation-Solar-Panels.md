@@ -6,9 +6,9 @@ They are built with a workbench, diamond block, and daylight sensor stacked like
 
 ![Daylight Sensor Multiblock](https://i.gyazo.com/5a86bfab7a0d4aa028f42c0c41e2e8e2.png)
 
-Each sensor generates an average of five power per second - however, if your wiring is inefficient, then some of it can disappear into oblivion.
+Each sensor generates an average of five power per second.
 
-Here is an example of a panel system with two outputs (highly compact, 50% efficiency):
+Here is an example of a panel system:
 ![Simple solar panel system](https://i.gyazo.com/b17d40ddd8f133273ccc762414b5c457.jpg)
-Note that it has a loose end, you can put a looped wire on that end or another power output wire (if you do not, 50% of the power will disappear):
+Note that it has a loose end, you can put a looped wire on that end or another power output wire to increase it's efficiency due to power pathfinding mechanism:
 ![Loose End](https://i.gyazo.com/adf5e4deb45406e3ae7f81bb083212dc.png)
