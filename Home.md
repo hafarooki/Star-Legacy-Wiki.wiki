@@ -51,3 +51,7 @@ In other systems like Frigus and Ignum, you may find interesting planets with it
 You can claim unclaimed regions as settlements. To create one, use /s create [settlementname]. Each settlement costs depending on the area of the region. To keep the area, your settlement must pay an hourly upkeep depending on the size of your settlement. 
 
 To claim more regions, you need to establish a nation and claim another settlement. Use /n create [nationname] and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
+
+### Starships, Advancements, and More
+
+To learn more, click on each page on the right side of this wiki
