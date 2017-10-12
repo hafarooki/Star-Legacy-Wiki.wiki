@@ -14,11 +14,11 @@ To pilot your ship, you need to right-click the starship computer with a clock i
 After piloting the ship, you can move your ship around. There are 3 ways to move your ship:
 ### 1. "Shift" Flying
 
-With Shift flying, you can move quickly over short distances, and quickly change directions. Hold the clock in your hand and look in the direction you want to move in and hold the sneak key (by default, shift, hence the name).
+With Shift flying, you can move quickly over short distances, and quickly change directions. Hold the clock in your hand and look in the direction you want to move in and hold the sneak key (by default, shift, hence the name). You can go horizontally, vertically, or diagonally.
 
 ### 2. Cruising
 
-Cruising is the best way to move over longer distances, like getting across a planet or going from the eco station to a planet, or travelling between planets. Your ship needs time to accelerate to a target speed while cruising and the speed you cruise at is determined by your [[thrusters|Starship-Thrusters]]. To cruise, use right-click on the cruise sign while facing the direction you want to go in. Cruising can go sideways and diagonally and is most effective when facing away the direction of your thrusters. (To make a cruise sign, place a sign that says [cruise] on line 1 and right-click it)
+Cruising is the best way to move over longer distances, like getting across a planet or going from the eco station to a planet, or travelling between planets. Your ship needs time to accelerate to a target speed while cruising and the speed you cruise at is determined by your [[thrusters|Starship-Thrusters]]. To cruise, use right-click on the cruise sign while facing the direction you want to go in. Cruising can go sideways and diagonally and is most effective when going in a direction facing away the direction of your thrusters (when your thrusters face back). (To make a cruise sign, place a sign that says [cruise] on line 1 and right-click it)
 
 ### 3. Steering
 
