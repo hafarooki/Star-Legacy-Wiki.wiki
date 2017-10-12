@@ -62,8 +62,6 @@ After you figure out the basics, you should join a settlement and pick a rank tr
 
 [https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Batteries] (Use these to carry power around with you.)
 
-[https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/CraftBook] (Use these to do many more automation tasks with different pipes and unique redstone circuitry.)
-
 [https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Elevators] (Use these to get up your buildings easily.)
 
 ==== Info ====
