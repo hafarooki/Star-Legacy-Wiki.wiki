@@ -3,6 +3,11 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 # Getting Started
 
 The interstellar government has offered you a starting balance from their refugee funds. Use it to acquire a ship from the shop and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using "/kit space". You can use the [Map](http://158.69.22.110:7070/?worldname=Andromeda&mapname=flat&zoom=3&x=36864&y=64&z=15176) to navigate the systems (Link in-game is "/map"). Pick a [Planet](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-the-Planets) to go to where you can start setting up a base. 
+### Re-textured blocks
+In this server you may encounter several different terms used for blocks. Here's an example of blocks which have been re-textured or renamed.
+![Re-textured blocks](https://i.imgur.com/sZ5TO7y.png)
+## Flying a ship
+After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. To pilot your ship, you need to right-click with your clock on the starship computer. In case you need one, use "/kit clock". To bring a passenger with you, they need to be on board the ship before you activate the ship. 
 
 ## Rank paths
 Meanwhile, you should decide on a rank path (/ranktrack). To do this you need to first apply on the [forum](http://www.minecraftforum.net/forums/servers/pc-servers/2854672-star-legacy-space-starships-machines-planets). There are three rank paths available: Colonist, Pirate, and Privateers
