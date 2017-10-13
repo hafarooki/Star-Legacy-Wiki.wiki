@@ -1,6 +1,5 @@
 First and foremost, welcome to Star Legacy. Your convoy has been attacked by a pirate fleet and in an attempt to escape, you hopped on a ship which carried you to Sobrii system. Now a refugee, you've lost all your possessions and need to start over in this strange galaxy. 
 
-# Table of Contents
 - [Getting Started](#getting-started)
     + [Re-textured blocks](#re-textured-blocks)
   * [Flying a ship](#flying-a-ship)
@@ -13,7 +12,9 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
   * [Claiming Land](#claiming-land)
   * [Getting to Neighboring Systems](#getting-to-neighboring-systems)
   * [Settlements and Nations](#settlements-and-nations)
-- [Starships, Advancements, and more](#starships--advancements--and-more)
+- [Main Features](#main-features)
+  * [Starships](#starships)
+  * [Automation Devices and Defenses](#automation-devices-and-defenses)
 - [Help build this Wiki!](#help-build-this-wiki-)
 
 # Getting Started
@@ -69,6 +70,7 @@ You can claim unclaimed regions as settlements. To create one, use /s create [se
 To claim more regions, you need to establish a nation and claim another settlement. Use /n create [nationname] and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
 
 # Main Features
+**This is what you're looking for.**
 ## Starships
 
 A starship comprises a lot more than the hull itself. Here's a list of components that your starship should have:
@@ -77,7 +79,7 @@ A starship comprises a lot more than the hull itself. Here's a list of component
 * [[Thrusters|Starship-Thrusters]]: These stick out of the back and provide boost to your starship speed.
 * [[Weapons|Starship-Weapons]]: Shoot other ships, blocks and more!
 * [[Hyperdrives|Starship-Hyperdrives]]: Hyperdrives lets you jump through hyperspace to reach other systems in a short time.
-* [[Navigational Computer|Starship-Navcomputer]]: A navcomp eliminates the need of a hyperspace beacon to travel in hyperspace.
+* [[Navigational Computer|Starship-Navcomputers]]: A navcomp eliminates the need of a hyperspace beacon to travel in hyperspace.
 * [[Mining Drills|Starship-Drills]]: Used to mine asteroids and alike. Requires power.
 To learn more, click on each page on the right side of this wiki
 * [[Gravity Wells|Starship-Gravity-Wells]]: Used mostly by pirates to intercept people traveling in hyperspace by creating a mass shadow, bringing unsuspecting hyperspace travelers out of hyperspace. They can also freeze nearby cruising ships, immobilizing them effectively.
