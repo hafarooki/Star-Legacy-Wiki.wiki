@@ -24,7 +24,8 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 
 The interstellar government has provided you a starting balance from their refugee funds. Use it to acquire a ship from the ship dealer and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using "/kit space". You can use the [Map (http://starlegacy.net/map)](http://starlegacy.net/map) to navigate the systems (Accessible in-game with "/map"). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [Planet](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-the-Planets) to go to where you can start setting up a base. 
 ### Re-textured blocks
-In this server you may encounter several different terms used for blocks and new minerals alike. To maximize your experience, it is recommended to use the provided server resource pack which can also be downloaded offline [here](https://github.com/Miclebrick/StarLegacyResourcepack/blob/master/StarLegacyPack.zip?raw=true). Here's an example of blocks which have been re-textured or renamed:
+In this server you may encounter several different terms used for blocks and new minerals alike. To maximize your experience, it is recommended to use the provided server resource pack which can also be downloaded offline [here](https://github.com/Miclebrick/StarLegacyResourcepack/blob/master/StarLegacyPack.zip?raw=true).  
+Here's an example of blocks which have been re-textured or renamed:
 ![Re-textured blocks diagram](https://i.imgur.com/rxwpHkc.png)
 Left to right:
 * Starship Computer (Jukebox), Sponge (Technical Block), End Rod (Wire), Redstone Lamp (Tier 2 Thruster), Glowstone (Tier 1 Thruster).
