@@ -1,5 +1,6 @@
 First and foremost, welcome to Star Legacy. Your convoy has been attacked by a pirate fleet and in an attempt to escape, you hopped on a ship which carried you to Sobrii system. Now a refugee, you've lost all your possessions and need to start over in this strange galaxy. 
 
+# Table of Contents
 - [Getting Started](#getting-started)
     + [Re-textured blocks](#re-textured-blocks)
   * [Flying a ship](#flying-a-ship)
