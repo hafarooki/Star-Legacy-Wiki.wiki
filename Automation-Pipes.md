@@ -16,7 +16,7 @@ _Glass panes may also be used in place of glass blocks_
 
 If you use stained glass pipes, then the pipes don't mix with stained glass pipes of other colors even if they are touching.
 
-## Examples:
+## Examples
 ![Exhibit A](https://i.imgur.com/WiOAyZW.png)
 In this simple diagram, the contents of the left chest is being extracted to the right chest.
 ![Exhibit B](https://i.imgur.com/IAyEmTh.png)
