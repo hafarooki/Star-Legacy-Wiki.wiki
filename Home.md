@@ -4,7 +4,7 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 - [Getting Started](#getting-started)
     + [Re-textured blocks](#re-textured-blocks)
   * [Flying a ship](#flying-a-ship)
-    + [1. "Shift" Flying](#1--shift--flying)
+    + [1. "Shift" Flying](#1-shift-flying)
     + [2. Cruising](#2-cruising)
     + [3. Steering](#3-steering)
       - [Tips](#tips)
