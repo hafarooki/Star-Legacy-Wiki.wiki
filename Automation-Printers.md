@@ -13,9 +13,9 @@ You replace the red blocks with the "machinery blocks", the blue block with "cor
 
 #### Carbon Printer
 
-See also: [Carbon Processors](http://www.starlegacy.net/wiki/m/44193093/page/Carbon_Processor)
+See also: [[Carbon Processors|Automation-Carbon-Processors]]
 
-Generates: 2x Graxene Powder (Concrete Powder) Machinery Blocks: Sponge Core Block: Magma Product: Graxene Powder (Concrete Powder)
+Generates: 2x White Graxene Powder (Concrete Powder) Machinery Blocks: Sponge Core Block: Magma Product: Graxene Powder (Concrete Powder)
 
 #### Technical Printer
 
