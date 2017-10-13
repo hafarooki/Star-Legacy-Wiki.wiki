@@ -18,6 +18,8 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
   * [Automation Devices and Defenses](#automation-devices-and-defenses)
 - [Help build this Wiki!](#help-build-this-wiki-)
 
+***
+
 # Getting Started
 
 The interstellar government has provided you a starting balance from their refugee funds. Use it to acquire a ship from the ship dealer and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using "/kit space". You can use the [Map (http://starlegacy.net/map)](http://starlegacy.net/map) to navigate the systems (Accessible in-game with "/map"). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [Planet](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-the-Planets) to go to where you can start setting up a base. 
