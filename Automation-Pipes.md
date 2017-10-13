@@ -12,7 +12,7 @@ To extract items using pipes, you need a container with an extractor **(Crafting
 
 Glass pipes are used to make long and potentially complicated systems. Glass pipes attempt to put items into inventory blocks next to them if available and also move onto connected pipes. If there are inventory blocks touching it that can fit the item, then it puts the item there. If there are pipes touching it, then first it checks if there is one in the direction it was already going. Otherwise, it picks a random one. If there is nothing, it stops.
 
-_Glass panes may also be used instead of glass blocks
+_Glass panes may also be used in place of glass blocks_
 
 ### Stained Glass Pipes 
 
