@@ -16,7 +16,7 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 - [Main Features](#main-features)
   * [Starships](#starships)
   * [Automation Devices and Defenses](#automation-devices-and-defenses)
-- [Help build this Wiki!](#help-build-this-wiki-)
+- [Help build this Wiki!](#help-build-this-wiki)
 
 ***
 
