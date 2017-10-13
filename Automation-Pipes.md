@@ -5,7 +5,7 @@ Pipes are useful tools that allow you to easily transport and organize items. Yo
 
 ## Extracting items
 
-To extract items using pipes, you need a container with an extractor **(Crafting Table)**. The items inside the container will be extracted and moved through the pipes.
+To extract items using pipes, you need a container with an extractor **(Crafting Table)**. The items inside the container will be extracted and moved through the pipes. Hoppers can also be used, placed under the container. They have more flexibility in setting directions, perfect for compact pipe designs.
 
 
 ## Glass Pipes
