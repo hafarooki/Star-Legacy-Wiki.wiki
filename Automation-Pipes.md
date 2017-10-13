@@ -19,6 +19,7 @@ _Glass panes may also be used in place of glass blocks_
 If you use stained glass pipes, then the pipes don't mix with stained glass pipes of other colors even if they are touching.
 
 Example:
-![](https://cdn.discordapp.com/attachments/323352015688302592/362700698711883776/2017-09-28_05.42.51.png)
-
-The items inside the chest are extracted by the crafting table and moves through the colored glass into the furnace.
+![Exhibit A](https://i.imgur.com/WiOAyZW.png)
+In this simple diagram, the contents of the left chest is being extracted to the right chest.
+![Exhibit B](https://i.imgur.com/IAyEmTh.png)
+Here is an example of a pipe system being looped. The hopper pulls out the content of the small chest to the large chests. The nearest chest (the bottom one) will first to be filled up, while the second chest (the top one) fills after the bottom one is full. The extractors pull the items to the small chest through the red pipe without conflicting and getting mixed with the blue pipe.
