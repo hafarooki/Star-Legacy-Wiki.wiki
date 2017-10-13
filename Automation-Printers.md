@@ -9,7 +9,7 @@ To use the printer, ensure the sign has power. Then, put a focusing lens (prisma
 ![](https://image.prntscr.com/image/PboLkJC-SgWdYxtRmb9jsA.png)
 ![](https://image.prntscr.com/image/hf1Xm9AOQyK8I4ci7EdULQ.png)
 
-You replace the red blocks with the "<style="color:red;">machinery blocks</style>", the blue block with "core blocks", and the white block with the "product block".
+You replace the red blocks with the "<span style="color:red">machinery blocks</span>", the blue block with "core blocks", and the white block with the "product block".
 
 #### Carbon Printer
 
