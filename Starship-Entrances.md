@@ -1,5 +1,5 @@
 # Boarding Ramps
-Boarding ramps can be opened or shut only from inside of the ship. To use the boarding ramp apply a sign with "[boardingramp]" in the first line and right-click to activate. Right-click on the sign opens or closes the ramp. When the ramp is opened, the block under the sign will be removed, the block behind the removed block will be lowered by 1, and the rest will be unaltered. Any blocks can be used for this setup. Boarding ramps come pre-installed on some ships purchasable at eco stations.
+Boarding ramps can be opened or shut only from inside of the ship. To use a boarding ramp, apply a sign with "[boardingramp]" in the first line and right-click to activate. Right-click on the sign opens or closes the ramp. When the ramp is opened, the block under the sign will be removed, the block behind the removed block will be lowered by 1, and the rest will be unaltered. Any blocks can be used for this setup. Boarding ramps come pre-installed on some ships purchasable at eco stations.
 ![Boarding ramp diagram.](https://i.imgur.com/683vw7K.png)
 
 # Docking Tubes
