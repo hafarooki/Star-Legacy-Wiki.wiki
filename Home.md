@@ -83,6 +83,7 @@ A starship comprises a lot more than the hull itself. Here's a list of component
 * [[Mining Drills|Starship-Drills]]: Used to mine asteroids and alike. Requires power.
 To learn more, click on each page on the right side of this wiki
 * [[Gravity Wells|Starship-Gravity-Wells]]: Used mostly by pirates to intercept people traveling in hyperspace by creating a mass shadow, bringing unsuspecting hyperspace travelers out of hyperspace. They can also freeze nearby cruising ships, immobilizing them effectively.
+* [[Doors|Starship-Entrances]]: What? You think a trap door should be the only way to get in your ship?
 
 ## Automation Devices and Defenses
 Extract energy from your surroundings to power automated tools which increase your productivity or even help defend your base.
