@@ -1,4 +1,4 @@
-``Printers do what alchemists couldn't - convert cobblestone into other blocks! You can use printers to generate carbyne (concrete/ship hull blocks), technical blocks (sponges), armor (terracotta/stained clay), and glass.
+Printers do what alchemists couldn't - convert cobblestone into other blocks! You can use printers to generate carbyne (concrete/ship hull blocks), technical blocks (sponges), armor (terracotta/stained clay), and glass.
 
 To use the printer, ensure the sign has power. Then, put a focusing lens (prismarine crystals) in the top slot. Then, put cobblestone in the fuel slot. The printer should now begin printing.
 
