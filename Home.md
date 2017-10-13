@@ -23,7 +23,7 @@ The interstellar government has provided you a starting balance from their refug
 In this server you may encounter several different terms used for blocks. Here's an example of blocks which have been re-textured or renamed.
 ![Re-textured blocks](https://i.imgur.com/sZ5TO7y.png)
 ## Flying a ship
-After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. On the UI you will see several options. Here you can also choose to add pilots who can access your ship and change the ship type
+After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. On the UI you will see several options. Here you can also choose to add pilots who can access your ship or change the ship's type (more on that later).
 
 To pilot your ship, you need to right-click the starship computer with a clock in your hand. Think of the clock as the keys and steering wheel to your ship. In case you need one, use "/kit clock". To bring a passenger with you, they need to be on board the ship before you activate the ship.
 
@@ -68,9 +68,35 @@ You can claim unclaimed regions as settlements. To create one, use /s create [se
 
 To claim more regions, you need to establish a nation and claim another settlement. Use /n create [nationname] and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
 
-# Starships, Advancements, and more
+# Main Features
+## Starships
 
+A starship comprises a lot more than the hull itself. Here's a list of components that your starship should have:
+* [[Type|Starship-Types]]: A starship has a classification based on its size and your rank. The higher your rank, the bigger your ship can be.
+* [[Shields|Starship-Shields]]: The most important component of your starship. Keeps your ship together under fire.
+* [[Thrusters|Starship-Thrusters]]: These stick out of the back and provide boost to your starship speed.
+* [[Weapons|Starship-Weapons]]: Shoot other ships, blocks and more!
+* [[Hyperdrives|Starship-Hyperdrives]]: Hyperdrives lets you jump through hyperspace to reach other systems in a short time.
+* [[Navigational Computer|Starship-Navcomputer]]: A navcomp eliminates the need of a hyperspace beacon to travel in hyperspace.
+* [[Mining Drills|Starship-Drills]]: Used to mine asteroids and alike. Requires power.
 To learn more, click on each page on the right side of this wiki
+* [[Gravity Wells|Starship-Gravity-Wells]]: Used mostly by pirates to intercept people traveling in hyperspace by creating a mass shadow, bringing unsuspecting hyperspace travelers out of hyperspace. They can also freeze nearby cruising ships, immobilizing them effectively.
+
+## Automation Devices and Defenses
+Extract energy from your surroundings to power automated tools which increase your productivity or even help defend your base.
+* [[Automation Power Machines|Automation-Power-Machines]]: From generating power to storing them. The basics of the rest of this list.
+* [[Automation Wires|Automation-Wires]]: Different kinds of wires to transport power.
+* [[Pipes|Automation-Pipes]]: Transfer items efficiently using pipes. Useful to make auto loading/unloading contraptions and other automatons.
+* [[Batteries|Batteries]]: A more mobile form of energy storage.
+* [[Gas Collectors|Automation-Gas-Collectors]]: Collect different kinds of gasses for fuel and other uses.
+* [[Solar Panels|Automation-Solar-Panels]]: Harness the energy of the sun!
+* [[Printers|Automation-Printers]]: Print other blocks out of cobblestone.
+* [[Carbon Processors|Automation-Carbon-Processors]]: Turn graxene powder (concrete powder) into carbyne (concrete) blocks in an instant!
+* [[Base Shields|Defense-Base-Shields]]: Surround your base with a spherical shield.
+* [[Area Shields|Defense-Area-Shields]]: Keeps your blocks together. Basically preventing them to be blown into bits.
+* [[Turrets|Defense-Turrets]]: Powerful turrets to shoot back at enemies. Also mountable on ships!
+* [[Elevators|Elevators]]: Go up or down, better than boring stairs.
+* [[Power Gears|Power-Gear]]: From armor to guns, much more powerful than swords and bows.
 
 # Help build this Wiki!
 
