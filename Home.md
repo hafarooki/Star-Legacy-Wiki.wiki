@@ -1,23 +1,5 @@
 First and foremost, welcome to Star Legacy. Your convoy has been attacked by a pirate fleet and in an attempt to escape, you hopped on a ship which carried you to Sobrii system. Now a refugee, you've lost all your possessions and need to start over in this strange galaxy. 
 
-# Table of Contents
-- [Getting Started](#getting-started)
-    + [Re-textured blocks](#re-textured-blocks)
-  * [Flying a ship](#flying-a-ship)
-    + [1. "Shift" Flying](#1--shift--flying)
-    + [2. Cruising](#2-cruising)
-    + [3. Steering](#3-steering)
-      - [Tips](#tips)
-  * [Rank and Advancements](#ranks-and-advancements)
-  * [Cryopod](#cryopod)
-  * [Claiming Land](#claiming-land)
-  * [Getting to Neighboring Systems](#getting-to-neighboring-systems)
-  * [Settlements and Nations](#settlements-and-nations)
-- [Main Features](#main-features)
-  * [Starships](#starships)
-  * [Automation Devices and Defenses](#automation-devices-and-defenses)
-- [Help build this Wiki!](#help-build-this-wiki-)
-
 ***
 
 # Getting Started
