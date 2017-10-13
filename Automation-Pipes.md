@@ -1,5 +1,3 @@
-### Pipes
-
 Pipes are useful tools that allow you to easily transport and organize items. You can use pipes for managing factories and furnace systems and for unloading/loading items onto ships.
 
 
