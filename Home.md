@@ -7,7 +7,7 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
     + [2. Cruising](#2-cruising)
     + [3. Steering](#3-steering)
       - [Tips](#tips)
-  * [Rank paths](#rank-paths)
+  * [Rank and Advancements](#ranks-and-advancements)
   * [Cryopod](#cryopod)
   * [Claiming Land](#claiming-land)
   * [Getting to Neighboring Systems](#getting-to-neighboring-systems)
@@ -46,13 +46,15 @@ Using the helm of your starship, you can rotate it right or left 90 degrees. To 
  - Remember to click on your name on the map again after going through a world transfer! (i.e. entering a planet)
  - To release your starship, type /release or right click the starship computer
 
-## Rank paths
+## Ranks and Advancements
 Meanwhile, you should decide on a rank path (/ranktrack). To do this you need to first apply on the [forum](http://www.minecraftforum.net/forums/servers/pc-servers/2854672-star-legacy-space-starships-machines-planets). There are three rank paths available: Colonist, Pirate, and Privateers
 * **Colonists**: Colonists can have bigger cargo space on their ships but they carry less fire power. They make their money mostly by trading, mining, or farming. Colonists advance ranks by earning money (1 credit = 4 points).
 * **Pirates**: Pirates have limited cargo space but carry a decent amount of fire power. They make their money mostly by looting colonists. Pirates advance ranks by killing players other than refugees (1000 points) and shooting their ships down (5000 points).
 * **Privateers**: Privateers also have limited cargo space and better fire power than colonists. They work their hardest to keep colonists safe from pirates. Privateers advance ranks by killing pirates (2000 points) and shooting their ships down (10000 points).
 
-After choosing a rank path, you may now earn points. Points can be used to rank up, unlocking access to bigger ships, or traded for advancements in technology such as [hyperdrives](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Hyperdrives), [navigational computers](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Starship-Navcomputers), etc. More advancements will be made available to unlock as you rank up.
+After choosing a rank path, you may now earn points. Points can be used to rank up, unlocking bigger ship types and making higher tier advancements available to unlock.
+
+Advancements are unlockable technologies which can be implemented to your ship, defenses, or automatons (more on that later). They also cost points to unlock, increasingly more expensive the higher the tier. Advancements can be implemented on ships, defenses, and automatons. [Click here to jump to Advancements](#main-features).
 
 ## Cryopod
 Now that you're on a planet, you should build a cryopod. A cryopod is where you'd respawn if you die. If a cryopod gets destroyed, obstructed, or moved, you will respawn at the eco station instead. You also can not have more than one cryopod. You can acquire the basic materials you need from "/kit cryo". After building your cryopod, put a sign with "[cryopod]" on the first line and right-click on the sign to activate it. Below is the simplest design for a cryopod. You should cover your cryopod with more blocks or even hide it to prevent it being destroyed. For more info use "/info cryopod"
