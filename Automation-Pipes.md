@@ -3,9 +3,9 @@
 Pipes are useful tools that allow you to easily transport and organize items. You can use pipes for managing factories and furnace systems and for unloading/loading items onto ships.
 
 
-### Exporting
+### Extracting items
 
-To export items using pipes, you need a container with an extractor **(Crafting Table)**. The items inside the container will be extracted and moved through the pipes.
+To extract items using pipes, you need a container with an extractor **(Crafting Table)**. The items inside the container will be extracted and moved through the pipes.
 
 
 ### Glass Pipes
