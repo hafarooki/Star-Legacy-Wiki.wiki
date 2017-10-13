@@ -1,5 +1,21 @@
 First and foremost, welcome to Star Legacy. Your convoy has been attacked by a pirate fleet and in an attempt to escape, you hopped on a ship which carried you to Sobrii system. Now a refugee, you've lost all your possessions and need to start over in this strange galaxy. 
 
+# Table of Contents
+- [Getting Started](#getting-started)
+    + [Re-textured blocks](#re-textured-blocks)
+  * [Flying a ship](#flying-a-ship)
+    + [1. "Shift" Flying](#1--shift--flying)
+    + [2. Cruising](#2-cruising)
+    + [3. Steering](#3-steering)
+      - [Tips](#tips)
+  * [Rank paths](#rank-paths)
+  * [Cryopod](#cryopod)
+  * [Claiming Land](#claiming-land)
+  * [Getting to Neighboring Systems](#getting-to-neighboring-systems)
+  * [Settlements and Nations](#settlements-and-nations)
+- [Starships, Advancements, and more](#starships--advancements--and-more)
+- [Help build this Wiki!](#help-build-this-wiki-)
+
 # Getting Started
 
 The interstellar government has provided you a starting balance from their refugee funds. Use it to acquire a ship from the ship dealer and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using "/kit space". You can use the [Map (http://starlegacy.net/map)](http://starlegacy.net/map) to navigate the systems (Accessible in-game with "/map"). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [Planet](https://github.com/Miclebrick/Star-Legacy-Wiki/wiki/Guide-to-the-Planets) to go to where you can start setting up a base. 
