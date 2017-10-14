@@ -97,6 +97,12 @@ A starship comprises a lot more than the hull itself. Here's a list of component
 * [[Gravity Wells|Starship-Gravity-Wells]]: Used mostly by pirates to intercept people traveling in hyperspace by creating a mass shadow, bringing unsuspecting hyperspace travelers out of hyperspace. They can also freeze nearby cruising ships, immobilizing them effectively.
 * [[Doors|Starship-Entrances]]: What? You think a trap door should be the only way to get in your ship?
 
+Also, check out these guides as well:
+* [[Guide to Combat and Ship vs Ship (SvS)|Guide-to-Combat-and-Combat-Ships]]: How ship powers work and to better know how to manage them properly.
+* [[Guide to Cargo Trading|Guide-to-Cargo-Trading]]: How to make money from trade routes between systems
+* [[Guide to Planets|Guide-to-the-Planets]]: Where to find them and what to expect on each of them.
+* [[More info on scaling|Guide-to-Scale]]: For realism sake.
+
 ## Automation Devices and Defenses
 Extract energy from your surroundings to power automated tools which increase your productivity or even help defend your base.
 * [[Power Machines|Automation-Power-Machines]]: From generating power to storing them. The basics of the rest of this list.
