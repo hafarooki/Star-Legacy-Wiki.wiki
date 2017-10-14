@@ -99,13 +99,13 @@ A starship comprises a lot more than the hull itself. Here's a list of component
 
 ## Automation Devices and Defenses
 Extract energy from your surroundings to power automated tools which increase your productivity or even help defend your base.
-* [[Automation Power Machines|Automation-Power-Machines]]: From generating power to storing them. The basics of the rest of this list.
-* [[Automation Wires|Automation-Wires]]: Different kinds of wires to transport power.
+* [[Power Machines|Automation-Power-Machines]]: From generating power to storing them. The basics of the rest of this list.
+* [[Wires|Automation-Wires]]: Different kinds of wires to transport power.
 * [[Pipes|Automation-Pipes]]: Transfer items efficiently using pipes. Useful to make auto loading/unloading contraptions and other automatons.
 * [[Batteries|Batteries]]: A more mobile form of energy storage.
 * [[Gas Collectors|Automation-Gas-Collectors]]: Collect different kinds of gasses for fuel and other uses.
 * [[Solar Panels|Automation-Solar-Panels]]: Harness the energy of the sun!
-* [[Printers|Automation-Printers]]: Print other blocks out of cobblestone.
+* [[Printers|Automation-Printers]]: Print other blocks like carbyne, terracotta, technical blocks, and glass out of cobblestone.
 * [[Carbon Processors|Automation-Carbon-Processors]]: Turn graxene powder (concrete powder) into carbyne (concrete) blocks in an instant!
 * [[Base Shields|Defense-Base-Shields]]: Surround your base with a spherical shield.
 * [[Area Shields|Defense-Area-Shields]]: Keeps your blocks together. Basically preventing them to be blown into bits.
