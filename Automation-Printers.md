@@ -11,7 +11,7 @@ To use the printer, ensure the sign has power. Then, put a focusing lens (prisma
 
 You replace the red blocks with the "machinery blocks"(&#x1F534;), the blue block with "core blocks" (&#x1F535;), and the white block with the "product block" (&#x26aa;).
 
-Ingredients: 1x Furnace, 1x Hopper, 1x Dropper, 1x Noteblock, 7x Glass, 4x Stained Glass, 3x Copper Blocks, 6 Iron Blocks, 1x Sign, 2x Machinery Blocks, 1x Core Block, 1x Product Block
+Ingredients: 1x Furnace, 1x Hopper, 1x Dropper, 1x Noteblock, 7x Glass, 4x Stained Glass, 3x Copper Blocks, 6 Iron Blocks, 1x Sign, 2x Machinery Blocks, 1x Core Block, 1x Product Block.
 
 #### Carbon Printer
 
