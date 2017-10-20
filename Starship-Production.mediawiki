@@ -14,3 +14,5 @@ Multiblock:
 [[https://cdn.discordapp.com/attachments/268890047153963011/336347482797637633/unknown.png]]
 
 Once you have it set up, you must make sure you have all of the required materials in the chest. Also make sure that there is a clear space to the front right of the back of the factory. Finally, you can right click the sign and watch it build your ship automatically!
+
+UPDATE: You can now use ship factories with money instead of items - simply put a gold nugget/ingot/block in the fuel slot, and it will  use credits instead. To see the cost do /blueprint info <blueprint> and it will tell you before the block distribution.
