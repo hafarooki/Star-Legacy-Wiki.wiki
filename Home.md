@@ -22,7 +22,7 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 
 # Getting Started
 
-The interstellar government has provided you a starting balance from their refugee funds. Use it to acquire a ship from the ship dealer and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using "/kit space". You can use the [Map (http://starlegacy.net/map)](http://starlegacy.net/map) to navigate the systems (Accessible in-game with "/map"). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [[Planet|Guide-to-the-Planets]] to go to where you can start setting up a base. 
+The interstellar government has provided you a starting balance from their refugee funds. Use it to acquire a ship from the ship dealer and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using `/kit space`. You can use the [Map (http://starlegacy.net/map)](http://starlegacy.net/map) to navigate the systems (Accessible in-game with `/map`). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [[Planet|Guide-to-the-Planets]] to go to where you can start setting up a base. 
 ## Re-textured blocks
 In this server you may encounter several different terms used for blocks and new minerals alike. To maximize your experience, it is recommended to use the provided server resource pack which can also be downloaded offline **[here](https://github.com/Miclebrick/StarLegacyResourcepack/blob/master/StarLegacyPack.zip?raw=true)**.  
 Here's an example of blocks which have been re-textured or renamed:
@@ -37,7 +37,7 @@ Left to right:
 ## Flying a ship
 After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. On the UI you will see several options. Here you can also choose to add pilots who can access your ship or change the ship's type (more on that later).
 
-To pilot your ship, you need to right-click the starship computer with a clock in your hand. Think of the clock as the keys and steering wheel to your ship. In case you need one, use "/kit clock". To bring a passenger with you, they need to be on board the ship before you activate the ship.
+To pilot your ship, you need to right-click the starship computer with a clock in your hand. Think of the clock as the keys and steering wheel to your ship. In case you need one, use `/kit clock`. To bring a passenger with you, they need to be on board the ship before you activate the ship.
 
 After piloting the ship, you can move your ship around. There are 3 ways to move your ship:
 ### 1. "Shift" Flying
@@ -55,10 +55,10 @@ Using the helm of your starship, you can rotate it right or left 90 degrees. To 
  - If there is a block in the way of your ship, you cannot move it in that direction.
  - Stained glass blocks act as hangars - you can fly through them!
  - Remember to click on your name on the map again after going through a world transfer! (i.e. entering a planet)
- - To release your starship, type /release or right click the starship computer
+ - To release your starship, type `/release` or right click the starship computer
 
 ## Ranks and Advancements
-Meanwhile, you should decide on a rank path (/ranktrack). To do this you need to first apply on the [forum](http://www.minecraftforum.net/forums/servers/pc-servers/2854672-star-legacy-space-starships-machines-planets). Be sure to not forget to read the rules **[[here|Rules]]**. There are three rank paths available: Colonist, Pirate, and Privateers
+Meanwhile, you should decide on a rank path (`/ranktrack`). To do this you need to first apply on the [forum](http://www.minecraftforum.net/forums/servers/pc-servers/2854672-star-legacy-space-starships-machines-planets). Be sure to not forget to read the rules **[[here|Rules]]**. There are three rank paths available: Colonist, Pirate, and Privateers
 * **Colonists**: Colonists can have bigger cargo space on their ships but they carry less fire power. They make their money mostly by trading, mining, or farming. Colonists advance ranks by earning money (1 credit = 4 points).
 * **Pirates**: Pirates have limited cargo space but carry a decent amount of fire power. They make their money mostly by looting colonists. Pirates advance ranks by killing players other than refugees (1000 points) and shooting their ships down (5000 points).
 * **Privateers**: Privateers also have limited cargo space and better fire power than colonists. They work their hardest to keep colonists safe from pirates. Privateers advance ranks by killing pirates (2000 points) and shooting their ships down (10000 points).
@@ -68,23 +68,23 @@ After choosing a rank path, you may now earn points. Points can be used to rank 
 Advancements are unlockable technologies which can be implemented to your ship, defenses, or automatons (more on that later). They also cost points to unlock, increasingly more expensive the higher the tier. Advancements can be implemented on ships, defenses, and automatons. [Click here to jump to Advancements](#main-features).
 
 ## Cryopod
-Now that you're on a planet, you should build a cryopod. A cryopod is where you'd respawn if you die. If a cryopod gets destroyed, obstructed, or moved, you will respawn at the eco station instead. You also can not have more than one cryopod active at one time. You can acquire the basic materials you need from "/kit cryo". After building your cryopod, put a sign with "[cryopod]" on the first line and right-click on the sign to activate it. Below is the simplest basic design for a cryopod. You should cover your cryopod with more blocks or even hide it to prevent it being destroyed. For more info use "/info cryopod"
+Now that you're on a planet, you should build a cryopod. A cryopod is where you'd respawn if you die. If a cryopod gets destroyed, obstructed, or moved, you will respawn at the eco station instead. You also can not have more than one cryopod active at one time. You can acquire the basic materials you need from `/kit cryo`. After building your cryopod, put a sign with "[cryopod]" on the first line and right-click on the sign to activate it. Below is the simplest basic design for a cryopod. You should cover your cryopod with more blocks or even hide it to prevent it being destroyed. For more info use `/info cryopod`
 ![Diagram of a cryopod](https://i.imgur.com/oaleKwu.png)
 
 ## Claiming Land
-Now with a base set up you should protect it using GriefPrevention, or GP for short. You can do a basic claim using /claim. To do more advanced stuff like custom sizes and shapes, you'll need a golden shovel (gold can be acquired on asteroids). You may only have one GP claim in a world, but you can expand them later with a golden shovel. For more info, you should check out the tutorial in this [video on YouTube](http://bit.ly/mcgpuser).
+Now with a base set up you should protect it using GriefPrevention, or GP for short. You can do a basic claim using `/claim`. To do more advanced stuff like custom sizes and shapes, you'll need a golden shovel (gold can be acquired on asteroids). You may only have one GP claim in a world, but you can expand them later with a golden shovel. For more info, you should check out the tutorial in this [video on YouTube](http://bit.ly/mcgpuser).
 
 ## Getting to Neighboring Systems
 In other systems like Frigus and Ignum, you may find interesting planets with items that cannot be found in Sobrii. To get there, you will need a [[hyperdrive|Starship-Hyperdrives]]. A hyperdrive runs on Cheterite for fuel, which can be mined on asteroids. With your hyperdrive fueled and ready, head to one of the hyperspace beacons of the corresponding system you're heading to. With help of the hyperdrive, you can also establish trade routes between systems which import and export crates from or to other systems. For more info, check out [[Guide to Cargo Trading|Guide-to-Cargo-Trading]]. Once you've unlocked a [[navigational computer|Starship-Navcomputers]], you can use it to go through hyperspace to any point in space. However, you may get caught in mass shadows like dark matter, planets, or stars. The best way remains to be using hyperspace beacons.
 
 ## Settlements and Nations
-You can claim unclaimed regions as settlements. To create one, use /s create [settlementname]. Each settlement costs depending on the area of the region. To keep the area, your settlement must pay an hourly upkeep depending on the size of your settlement. 
+You can claim unclaimed regions as settlements. To create one, use `/s create <settlementname>`. Each settlement costs depending on the area of the region. To keep the area, your settlement must pay an hourly upkeep depending on the size of your settlement. 
 
-To claim more regions, you need to establish a nation and claim another settlement. Use /n create [nationname] and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
+To claim more regions, you need to establish a nation and claim another settlement. Use `/n create <nationname>` and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
 
 # Main Features
 **This is what you're looking for.**
-To see which command is needed to unlock an advancement, type "/advance" followed by pressing TAB to show all advancements available to unlock.
+To see which command is needed to unlock an advancement, type `/advance` followed by pressing TAB to show all advancements available to unlock.
 ## Starships
 
 A starship comprises a lot more than the hull itself. Here's a list of components that your starship should have:
