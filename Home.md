@@ -68,7 +68,7 @@ After choosing a rank path, you may now earn points. Points can be used to rank 
 Advancements are unlockable technologies which can be implemented to your ship, defenses, or automatons (more on that later). They also cost points to unlock, increasingly more expensive the higher the tier. Advancements can be implemented on ships, defenses, and automatons. [Click here to jump to Advancements](#main-features).
 
 ## Cryopod
-Now that you're on a planet, you should build a cryopod. A cryopod is where you'd respawn if you die. If a cryopod gets destroyed, obstructed, or moved, you will respawn at the eco station instead. You also can not have more than one cryopod. You can acquire the basic materials you need from "/kit cryo". After building your cryopod, put a sign with "[cryopod]" on the first line and right-click on the sign to activate it. Below is the simplest design for a cryopod. You should cover your cryopod with more blocks or even hide it to prevent it being destroyed. For more info use "/info cryopod"
+Now that you're on a planet, you should build a cryopod. A cryopod is where you'd respawn if you die. If a cryopod gets destroyed, obstructed, or moved, you will respawn at the eco station instead. You also can not have more than one cryopod active at one time. You can acquire the basic materials you need from "/kit cryo". After building your cryopod, put a sign with "[cryopod]" on the first line and right-click on the sign to activate it. Below is the simplest basic design for a cryopod. You should cover your cryopod with more blocks or even hide it to prevent it being destroyed. For more info use "/info cryopod"
 ![Diagram of a cryopod](https://i.imgur.com/oaleKwu.png)
 
 ## Claiming Land
