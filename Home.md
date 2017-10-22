@@ -84,6 +84,7 @@ To claim more regions, you need to establish a nation and claim another settleme
 
 # Main Features
 **This is what you're looking for.**
+To see which command is needed to unlock an advancement, type "/advance" followed by pressing TAB to show all advancements available to unlock.
 ## Starships
 
 A starship comprises a lot more than the hull itself. Here's a list of components that your starship should have:
