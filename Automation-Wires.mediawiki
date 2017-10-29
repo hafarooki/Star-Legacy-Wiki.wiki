@@ -4,7 +4,7 @@ Wires are similar to pipes, except they transfer power between machines. You'll 
 <b>The power moves through the end rods, and if it ends up coming into contact with a noteblock of a valid machine, it transfers power to it</b>
 
 ==== Wire Recipe: ====
-[[https://i.gyazo.com/a832f35d4daa6417c9e67eb3c5dd1596.png]]
+[[https://i.imgur.com/h1797Ll.png?1]]
 
 (Requires 3x copper ingot)
 
