@@ -3,7 +3,7 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 # Table of Contents
 - [Getting Started](#getting-started)
   * [Re-textured blocks](#re-textured-blocks)
-  * [Added Recipes](#added-recipes)
+  * [Added Crafting Recipes](#added-crafting-recipes)
   * [Flying a ship](#flying-a-ship)
     + [1. "Shift" Flying](#1-shift-flying)
     + [2. Cruising](#2-cruising)
