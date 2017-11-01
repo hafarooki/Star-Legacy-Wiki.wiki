@@ -34,6 +34,11 @@ Left to right:
 * Copper Ore, Aluminum Ore, Cheterite Ore, Titanium Ore, Uranium Ore.
 * Copper Block, Aluminum Block, Cheterite Block, Titanium Block, Uranium Block.
 
+## Added Crafting Recipes
+* Sea Lantern can be crafted out of 4x Focusing Lens (Prismarine Crystals) and vice versa.
+* 4x Nether Quartz can be crafted out of Quartz Block.
+* [[Power Gears|Power-Gears]]
+
 ## Flying a ship
 After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. On the UI you will see several options. Here you can also choose to add pilots who can access your ship or change the ship's type (more on that later).
 
