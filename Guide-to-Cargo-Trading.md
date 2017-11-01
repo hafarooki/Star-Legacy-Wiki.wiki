@@ -82,7 +82,7 @@ Cargo crates are cheap in import systems and sell for more in export systems. He
     <td rowspan="4">Ice</td>
     <td rowspan="4">Frigus</td>
     <td rowspan="4">Ignum</td>
-    <td>Snow<br>Snowball<br>Ice<br>Packed Ice</td>
+    <td>Snow</td>
     <td rowspan="4">5.0 c</td>
     <td rowspan="4">7.0 c</td>
     <td rowspan="4">2.0 c</td>
