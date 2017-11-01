@@ -2,7 +2,8 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 
 # Table of Contents
 - [Getting Started](#getting-started)
-    + [Re-textured blocks](#re-textured-blocks)
+  * [Re-textured blocks](#re-textured-blocks)
+  * [Added Recipes](#added-recipes)
   * [Flying a ship](#flying-a-ship)
     + [1. "Shift" Flying](#1-shift-flying)
     + [2. Cruising](#2-cruising)
@@ -23,6 +24,7 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
 # Getting Started
 
 The interstellar government has provided you a starting balance from their refugee funds. Use it to acquire a ship from the ship dealer and head for a planet of liking. You also need to wear the space suit (chain armor) provided. Should you lose your space suit, you can always acquire a new one using `/kit space`. You can use the [Map (http://starlegacy.net/map)](http://starlegacy.net/map) to navigate the systems (Accessible in-game with `/map`). You can find yourself on the map by hovering over the little arrow on the right, then going to the player list on the bottom of the panel, and clicking on your name. If you don't see your name, try clicking the down arrow at the bottom of the player list to scroll down. Pick a [[Planet|Guide-to-the-Planets]] to go to where you can start setting up a base. 
+
 ## Re-textured blocks
 In this server you may encounter several different terms used for blocks and new minerals alike. To maximize your experience, it is recommended to use the provided server resource pack which can also be downloaded offline **[here](https://github.com/Miclebrick/StarLegacyResourcepack/blob/master/StarLegacyPack.zip?raw=true)**.  
 Here's an example of blocks which have been re-textured or renamed:
@@ -37,7 +39,9 @@ Left to right:
 ## Added Crafting Recipes
 * Sea Lantern can be crafted out of 4x Focusing Lens (Prismarine Crystals) and vice versa.
 * 4x Nether Quartz can be crafted out of Quartz Block.
-* [[Power Gears|Power-Gears]]
+* [[Power Gears|Power-Gear]].
+* Copper, Aluminum, Cheterite, Titanium, and Uranium Blocks out of 9x of each respective item.
+* 16x Wire (End Rod) can be crafted out of 3x Copper Ingots.
 
 ## Flying a ship
 After acquiring a ship, you need to first "re-detect" the ship. To do this you need to left-click with your clock on the starship computer. On the UI you will see several options. Here you can also choose to add pilots who can access your ship or change the ship's type (more on that later).
