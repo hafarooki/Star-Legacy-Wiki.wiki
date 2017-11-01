@@ -1,8 +1,8 @@
-By buying cargo crates for cheap in one system and selling them at another, you can make good amounts of profit. You get cargo crates from vendor booths at eco stations. It is recommended that you already have a cargo ship with auto loading and perhaps auto unloading, several double chests (at least two is recommend), and a hyperdrive.
+By buying cargo crates for cheap in one system and selling them at another, you can make good amounts of profit. You get cargo crates from vendor booths at eco stations. It is recommended that you already have a cargo ship with auto loaders and/or auto unloaders, several double chests (at least two is recommended), and a hyperdrive.
 
-To load cargo crates in your ship, you should hook it up to a booth with a docking tube and loading pipe. For an example of auto loading systems, see the spawn cargo (colonist) ships from tier 2+ (starting with the heavy shuttle).
+To load cargo crates in your ship, you should hook it up with a loading [[pipe|Automation-Pipes]]. Ship loaders need to use red pipes while unloaders use lime pipe. For an example of auto loading systems, see the spawn cargo (colonist) ships from tier 2+ (starting with the heavy shuttle).
 
-Cargo crates are cheap in import systems and sell for more in export systems.
+Cargo crates are cheap in import systems and sell for more in export systems. Here is a table of their prices.
 
 |            | Exporting System | Importing System | Content                                                        | Price per Crate | Selling Price | Profit per Crate | Profit per Chest |
 |------------|:----------------:|:----------------:|----------------------------------------------------------------|:---------------:|:-------------:|:----------------:|:----------------:|
