@@ -98,7 +98,7 @@ A starship comprises a lot more than the hull itself. Here's a list of component
 * [[Navigational Computer|Starship-Navcomputers]]: A navcomp eliminates the need of a hyperspace beacon to travel in hyperspace.
 * [[Mining Drills|Starship-Drills]]: Used to mine asteroids and alike. Requires power.
 * [[Gravity Wells|Starship-Gravity-Wells]]: Used mostly by pirates to intercept people traveling in hyperspace by creating a mass shadow, bringing unsuspecting hyperspace travelers out of hyperspace. They can also freeze nearby cruising ships, immobilizing them effectively.
-* [[Doors|Starship-Entrances]]: What? You think a trap door should be the only way to get in your ship?
+* [[Starship Entrances|Starship-Entrances]]: What? You think a trap door should be the only way to get in your ship? (Tractorbeams, Boarding Ramps, and Docking Tubes)
 * [[Ship Production/Factories|Starship-Production-and-Factories]]: Use these to reproduce your favorite ships after a pirate shoots it down, or if you want to make more of them!
 
 Also, check out these guides as well:
