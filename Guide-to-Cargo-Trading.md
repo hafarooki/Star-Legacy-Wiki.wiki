@@ -4,7 +4,7 @@ To load cargo crates in your ship, you should hook it up with a loading [[pipe|A
 
 Cargo crates are cheap in import systems and sell for more in export systems. Here is a table of their prices.
 
-|            | Exporting System | Importing System | Crate Content | Export Price | Import Price | Profit per Crate | Profit per Chest |
+|            | Exporting System | Importing System | Contents | Export Price | Import Price | Profit per Crate | Profit per Chest |
 |------------|:----------------:|:----------------:|---------------------------------------------------------|:------------:|:------------:|:----------------:|:----------------:|
 |    Wood    |      Sobrii      |       Ignum      | Acacia Wood  Oak Wood  Oak Wood Planks  Stick              |       20.0 c |       24.0 c |            4.0 c |          108.0 c |
 | Foodstuffs |      Sobrii      |   Ignum  Frigus  | Raw Fish  Raw Chicken  Apple  Bread  Carrot  Beetroot  Potato |       10.0 c |       12.5 c |            2.5 c |           67.5 c |
