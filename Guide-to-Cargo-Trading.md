@@ -16,53 +16,98 @@ Cargo crates are cheap in import systems and sell for more in export systems. He
     <th>Profit per Chest</th>
   </tr>
   <tr>
-    <td>Wood</td>
-    <td>Sobrii</td>
-    <td>Ignum</td>
-    <td>Acacia Wood<br>Oak Wood<br>Oak Wood Planks<br>Stick</td>
-    <td>20.0 c</td>
-    <td>24.0 c</td>
-    <td>4.0 c</td>
-    <td>108.0 c</td>
+    <td rowspan="4">Wood</td>
+    <td rowspan="4">Sobrii</td>
+    <td rowspan="4">Ignum</td>
+    <td>Acacia Wood</td>
+    <td rowspan="4">20.0 c</td>
+    <td rowspan="4">24.0 c</td>
+    <td rowspan="4">4.0 c</td>
+    <td rowspan="4">108.0 c</td>
   </tr>
   <tr>
-    <td>Foodstuffs</td>
-    <td>Sobrii</td>
-    <td>Ignum, Frigus</td>
-    <td>Raw Fish<br>Raw Chicken<br>Apple<br>Bread<br>Carrot<br>Beetroot<br>Potato</td>
-    <td>10.0 c</td>
-    <td>12.5 c</td>
-    <td>2.5 c</td>
-    <td>67.5 c</td>
+    <td>Oak Wood</td>
   </tr>
   <tr>
-    <td>Minerals</td>
-    <td>Frigus</td>
-    <td>Sobrii</td>
-    <td>Coal<br>Iron Ingot<br>Gold Ingot</td>
-    <td>50.0 c</td>
-    <td>55.0 c</td>
-    <td>5.0 c</td>
-    <td>135.0 c</td>
+    <td>Oak Wood Planks</td>
+  </tr>
+  <tr>
+    <td>Stick</td>
+  </tr>
+  <tr>
+    <td rowspan="7">Foodstuffs</td>
+    <td rowspan="7">Sobrii</td>
+    <td rowspan="7">Ignum, Frigus</td>
+    <td>Raw Fish</td>
+    <td rowspan="7">10.0 c</td>
+    <td rowspan="7">12.5 c</td>
+    <td rowspan="7">2.5 c</td>
+    <td rowspan="7">67.5 c</td>
+  </tr>
+  <tr>
+    <td>Raw Chicken</td>
+  </tr>
+  <tr>
+    <td>Apple</td>
+  </tr>
+  <tr>
+    <td>Bread</td>
+  </tr>
+  <tr>
+    <td>Carrot</td>
+  </tr>
+  <tr>
+    <td>Beetroot</td>
+  </tr>
+  <tr>
+    <td>Potato</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Minerals</td>
+    <td rowspan="3">Frigus</td>
+    <td rowspan="3">Sobrii</td>
+    <td>Coal</td>
+    <td rowspan="3">50.0 c</td>
+    <td rowspan="3">55.0 c</td>
+    <td rowspan="3">5.0 c</td>
+    <td rowspan="3">135.0 c</td>
+  </tr>
+  <tr>
+    <td>Iron Ingot</td>
+  </tr>
+  <tr>
+    <td>Gold Ingot</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Ice</td>
+    <td rowspan="4">Frigus</td>
+    <td rowspan="4">Ignum</td>
+    <td>Snow<br>Snowball<br>Ice<br>Packed Ice</td>
+    <td rowspan="4">5.0 c</td>
+    <td rowspan="4">7.0 c</td>
+    <td rowspan="4">2.0 c</td>
+    <td rowspan="4">54.0 c</td>
+  </tr>
+  <tr>
+    <td>Snowball</td>
   </tr>
   <tr>
     <td>Ice</td>
-    <td>Frigus</td>
-    <td>Ignum</td>
-    <td>Snow<br>Snowball<br>Ice<br>Packed Ice</td>
-    <td>5.0 c</td>
-    <td>7.0 c</td>
-    <td>2.0 c</td>
-    <td>54.0 c</td>
   </tr>
   <tr>
-    <td>Nether</td>
-    <td>Ignum</td>
-    <td>Frigus</td>
-    <td>Soulsand<br>Netherrack</td>
-    <td>15.0 c</td>
-    <td>17.0 c</td>
-    <td>2.0 c</td>
-    <td>54.0 c</td>
+    <td>Packed Ice</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Nether</td>
+    <td rowspan="2">Ignum</td>
+    <td rowspan="2">Frigus</td>
+    <td>Soulsand</td>
+    <td rowspan="2">15.0 c</td>
+    <td rowspan="2">17.0 c</td>
+    <td rowspan="2">2.0 c</td>
+    <td rowspan="2">54.0 c</td>
+  </tr>
+  <tr>
+    <td>Netherrack</td>
   </tr>
 </table>
