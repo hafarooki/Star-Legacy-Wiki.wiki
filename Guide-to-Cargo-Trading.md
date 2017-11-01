@@ -10,8 +10,8 @@ Cargo crates are cheap in export systems and sell for more in import systems. He
     <th>Exporting System</th>
     <th>Importing System</th>
     <th>Contents</th>
-    <th>Export Price</th>
-    <th>Import Price</th>
+    <th>Exporter Price</th>
+    <th>Importer Price</th>
     <th>Profit per Crate</th>
     <th>Profit per Chest</th>
   </tr>
