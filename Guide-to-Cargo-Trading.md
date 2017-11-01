@@ -4,10 +4,10 @@ To load cargo crates in your ship, you should hook it up with a loading [[pipe|A
 
 Cargo crates are cheap in import systems and sell for more in export systems. Here is a table of their prices.
 
-|            | Exporting System | Importing System | Content                                                        | Exporting Price | Importing Price | Profit per Crate | Profit per Chest |
-|------------|:----------------:|:----------------:|----------------------------------------------------------------|:---------------:|:-------------:|:----------------:|:----------------:|
-|    Wood    |      Sobrii      |       Ignum      | Acacia Wood  Oak Wood  Oak Wood Planks  Stick                  |          20.0 |        24.0 |            4.0 |          108.0 |
-| Foodstuffs |      Sobrii      |   Ignum, Frigus  | Raw Fish, Raw Chicken, Apple, Bread, Carrot, Beetroot, Potato |          10.0 |        12.5 |            2.5 |           67.5 |
-|  Minerals  |      Frigus      |      Sobrii      | Coal, Iron Ingot, Gold Ingot                                   |          50.0 |        55.0 |            5.0 |          135.0 |
-|     Ice    |      Frigus      |       Ignum      | Snow, Snowball, Ice, Packed Ice                                |           5.0 |         7.0 |            2.0 |           54.0 |
-|   Nether   |       Ignum      |      Frigus      | Soulsand, Netherrack                                           |          15.0 |        17.0 |            2.0 |           54.0 |
+|            | Exporting System | Importing System | Content                                                 | Export Price | Import Price | Profit per Crate | Profit per Chest |
+|------------|:----------------:|:----------------:|---------------------------------------------------------|:------------:|:------------:|:----------------:|:----------------:|
+|    Wood    |      Sobrii      |       Ignum      | Acacia Wood Oak Wood Oak Wood Planks Stick              |       20.0 c |       24.0 c |            4.0 c |          108.0 c |
+| Foodstuffs |      Sobrii      |   Ignum, Frigus  | Raw Fish Raw Chicken Apple Bread Carrot Beetroot Potato |       10.0 c |       12.5 c |            2.5 c |           67.5 c |
+|  Minerals  |      Frigus      |      Sobrii      | Coal Iron Ingot Gold Ingot                              |       50.0 c |       55.0 c |            5.0 c |          135.0 c |
+|     Ice    |      Frigus      |       Ignum      | Snow Snowball Ice Packed Ice                            |        5.0 c |        7.0 c |            2.0 c |           54.0 c |
+|   Nether   |       Ignum      |      Frigus      | Soulsand Netherrack                                     |       15.0 c |       17.0 c |            2.0 c |           54.0 c |
