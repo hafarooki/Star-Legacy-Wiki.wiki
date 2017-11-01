@@ -4,20 +4,12 @@ To load cargo crates in your ship, you should hook it up with a loading [[pipe|A
 
 Cargo crates are cheap in import systems and sell for more in export systems. Here is a table of their prices.
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-baqh{text-align:center;vertical-align:top}
-.tg .tg-lqy6{text-align:right;vertical-align:top}
-.tg .tg-yw4l{vertical-align:top}
-</style>
 <table class="tg">
   <tr>
     <th class="tg-yw4l"></th>
     <th class="tg-baqh">Exporting System</th>
     <th class="tg-baqh">Importing System</th>
-    <th class="tg-baqh">Contents</th>
+    <th class="tg-baqh" style="width: 2">Contents</th>
     <th class="tg-baqh">Export Price</th>
     <th class="tg-baqh">Import Price</th>
     <th class="tg-baqh">Profit per Crate</th>
