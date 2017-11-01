@@ -4,65 +4,65 @@ To load cargo crates in your ship, you should hook it up with a loading [[pipe|A
 
 Cargo crates are cheap in import systems and sell for more in export systems. Here is a table of their prices.
 
-<table class="tg">
+<table>
   <tr>
-    <th class="tg-yw4l"></th>
-    <th class="tg-baqh">Exporting System</th>
-    <th class="tg-baqh">Importing System</th>
-    <th class="tg-baqh" style="width: 2">Contents</th>
-    <th class="tg-baqh">Export Price</th>
-    <th class="tg-baqh">Import Price</th>
-    <th class="tg-baqh">Profit per Crate</th>
-    <th class="tg-baqh">Profit per Chest</th>
+    <th></th>
+    <th>Exporting System</th>
+    <th>Importing System</th>
+    <th>Contents</th>
+    <th>Export Price</th>
+    <th>Import Price</th>
+    <th>Profit per Crate</th>
+    <th>Profit per Chest</th>
   </tr>
   <tr>
-    <td class="tg-baqh">Wood</td>
-    <td class="tg-baqh">Sobrii</td>
-    <td class="tg-baqh">Ignum</td>
-    <td class="tg-yw4l">Acacia Wood,<br>Oak Wood,<br>Oak Wood Planks,<br>Stick</td>
-    <td class="tg-lqy6">20.0 c</td>
-    <td class="tg-lqy6">24.0 c</td>
-    <td class="tg-lqy6">4.0 c</td>
-    <td class="tg-lqy6">108.0 c</td>
+    <td>Wood</td>
+    <td>Sobrii</td>
+    <td>Ignum</td>
+    <td>Acacia Wood<br>Oak Wood<br>Oak Wood Planks<br>Stick</td>
+    <td>20.0 c</td>
+    <td>24.0 c</td>
+    <td>4.0 c</td>
+    <td>108.0 c</td>
   </tr>
   <tr>
-    <td class="tg-baqh">Foodstuffs</td>
-    <td class="tg-baqh">Sobrii</td>
-    <td class="tg-baqh">Ignum, Frigus</td>
-    <td class="tg-yw4l">Raw Fish,<br>Raw Chicken,<br>Apple,<br>Bread,<br>Carrot,<br>Beetroot,<br>Potato</td>
-    <td class="tg-lqy6">10.0 c</td>
-    <td class="tg-lqy6">12.5 c</td>
-    <td class="tg-lqy6">2.5 c</td>
-    <td class="tg-lqy6">67.5 c</td>
+    <td>Foodstuffs</td>
+    <td>Sobrii</td>
+    <td>Ignum, Frigus</td>
+    <td>Raw Fish<br>Raw Chicken<br>Apple<br>Bread<br>Carrot<br>Beetroot<br>Potato</td>
+    <td>10.0 c</td>
+    <td>12.5 c</td>
+    <td>2.5 c</td>
+    <td>67.5 c</td>
   </tr>
   <tr>
-    <td class="tg-baqh">Minerals</td>
-    <td class="tg-baqh">Frigus</td>
-    <td class="tg-baqh">Sobrii</td>
-    <td class="tg-yw4l">Coal,<br>Iron Ingot,<br>Gold Ingot</td>
-    <td class="tg-lqy6">50.0 c</td>
-    <td class="tg-lqy6">55.0 c</td>
-    <td class="tg-lqy6">5.0 c</td>
-    <td class="tg-lqy6">135.0 c</td>
+    <td>Minerals</td>
+    <td>Frigus</td>
+    <td>Sobrii</td>
+    <td>Coal<br>Iron Ingot<br>Gold Ingot</td>
+    <td>50.0 c</td>
+    <td>55.0 c</td>
+    <td>5.0 c</td>
+    <td>135.0 c</td>
   </tr>
   <tr>
-    <td class="tg-baqh">Ice</td>
-    <td class="tg-baqh">Frigus</td>
-    <td class="tg-baqh">Ignum</td>
-    <td class="tg-yw4l">Snow,<br>Snowball,<br>Ice,<br>Packed Ice</td>
-    <td class="tg-lqy6">5.0 c</td>
-    <td class="tg-lqy6">7.0 c</td>
-    <td class="tg-lqy6">2.0 c</td>
-    <td class="tg-lqy6">54.0 c</td>
+    <td>Ice</td>
+    <td>Frigus</td>
+    <td>Ignum</td>
+    <td>Snow<br>Snowball<br>Ice<br>Packed Ice</td>
+    <td>5.0 c</td>
+    <td>7.0 c</td>
+    <td>2.0 c</td>
+    <td>54.0 c</td>
   </tr>
   <tr>
-    <td class="tg-baqh">Nether</td>
-    <td class="tg-baqh">Ignum</td>
-    <td class="tg-baqh">Frigus</td>
-    <td class="tg-yw4l">Soulsand<br>Netherrack</td>
-    <td class="tg-lqy6">15.0 c</td>
-    <td class="tg-lqy6">17.0 c</td>
-    <td class="tg-lqy6">2.0 c</td>
-    <td class="tg-lqy6">54.0 c</td>
+    <td>Nether</td>
+    <td>Ignum</td>
+    <td>Frigus</td>
+    <td>Soulsand<br>Netherrack</td>
+    <td>15.0 c</td>
+    <td>17.0 c</td>
+    <td>2.0 c</td>
+    <td>54.0 c</td>
   </tr>
 </table>
