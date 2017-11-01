@@ -6,7 +6,7 @@ Cargo crates are cheap in import systems and sell for more in export systems. He
 
 |            | Exporting System | Importing System | Content                                                        | Exporting Price | Importing Price | Profit per Crate | Profit per Chest |
 |------------|:----------------:|:----------------:|----------------------------------------------------------------|:---------------:|:-------------:|:----------------:|:----------------:|
-|    Wood    |      Sobrii      |       Ignum      | Acacia Wood, Oak Wood, Oak Wood Planks, Stick                  |          20.0 |        24.0 |            4.0 |          108.0 |
+|    Wood    |      Sobrii      |       Ignum      | Acacia Wood  Oak Wood  Oak Wood Planks  Stick                  |          20.0 |        24.0 |            4.0 |          108.0 |
 | Foodstuffs |      Sobrii      |   Ignum, Frigus  | Raw Fish, Raw Chicken, Apple, Bread, Carrot, Beetroot, Potato |          10.0 |        12.5 |            2.5 |           67.5 |
 |  Minerals  |      Frigus      |      Sobrii      | Coal, Iron Ingot, Gold Ingot                                   |          50.0 |        55.0 |            5.0 |          135.0 |
 |     Ice    |      Frigus      |       Ignum      | Snow, Snowball, Ice, Packed Ice                                |           5.0 |         7.0 |            2.0 |           54.0 |
