@@ -96,7 +96,7 @@ To claim more regions, you need to establish a nation and claim another settleme
 
 ## Communications
 **Join us on Discord for more up-to-date information on changes!**  
-[![Discord Server Link](https://cdn.discordapp.com/attachments/341345428651900948/375705484251889664/unknown.png)](https://discordapp.com/invite/7AYCs7)
+<center>[![Discord Server Link](https://cdn.discordapp.com/attachments/341345428651900948/375705484251889664/unknown.png)](https://discordapp.com/invite/7AYCs7)</center>  
 Also, there are several chat channels you can use:
 *`/l [message]` or simply `/l` to chat/switch to local chat.
 *`/sc [message]` or simply `/sc` to chat/switch to settlement chat.
