@@ -14,6 +14,7 @@ First and foremost, welcome to Star Legacy. Your convoy has been attacked by a p
   * [Claiming Land](#claiming-land)
   * [Getting to Neighboring Systems](#getting-to-neighboring-systems)
   * [Settlements and Nations](#settlements-and-nations)
+  * [Communications](#communications)
 - [Main Features](#main-features)
   * [Starships](#starships)
   * [Automation Devices and Defenses](#automation-devices-and-defenses)
@@ -92,6 +93,15 @@ In other systems like Frigus and Ignum, you may find interesting planets with it
 You can claim unclaimed regions as settlements. To create one, use `/s create <settlementname>`. Each settlement costs depending on the area of the region. To keep the area, your settlement must pay an hourly upkeep depending on the size of your settlement. 
 
 To claim more regions, you need to establish a nation and claim another settlement. Use `/n create <nationname>` and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
+
+## Communications
+**Join us on Discord for more up-to-date information on changes!**
+[![Discord Server Link](https://cdn.discordapp.com/attachments/341345428651900948/375705484251889664/unknown.png)](https://discordapp.com/invite/7AYCs7)
+Also, there are several chat channels you can use:
+*`/l [message]` or simply `/l` to chat/switch to local chat.
+*`/sc [message]` or simply `/sc` to chat/switch to settlement chat.
+*`/nc [message]` or simply `/nc` to chat/switch to nation chat.
+*`/g [message]` or simply `/g` to chat/switch back to global chat.
 
 # Main Features
 **This is what you're looking for.**
