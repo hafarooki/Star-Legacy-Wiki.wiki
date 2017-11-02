@@ -95,7 +95,7 @@ You can claim unclaimed regions as settlements. To create one, use `/s create <s
 To claim more regions, you need to establish a nation and claim another settlement. Use `/n create <nationname>` and it will cost you 25000 credits. Nations need power to maintain their region and pay a significantly higher upkeep, but settlements in a nation won't have to pay upkeep anymore.
 
 ## Communications
-**Join us on Discord for more up-to-date information on changes!**
+**Join us on Discord for more up-to-date information on changes!**  
 [![Discord Server Link](https://cdn.discordapp.com/attachments/341345428651900948/375705484251889664/unknown.png)](https://discordapp.com/invite/7AYCs7)
 Also, there are several chat channels you can use:
 *`/l [message]` or simply `/l` to chat/switch to local chat.
